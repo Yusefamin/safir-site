@@ -1,39 +1,31 @@
 # سفير — Safir Paper Products Factory
 
-Arabic-first (RTL) marketing site for **مصنع سفير للمنتجات الورقية**, a Saudi paper products manufacturer.
+Arabic-first bilingual website for **مصنع سفير للمنتجات الورقية / Safir Paper Products Factory**, Riyadh. Content follows the 2026 company profile; colours, type and logo follow the 2026 brand identity guideline.
 
-Plain static HTML/CSS/JS — no build step. Open `index.html` in a browser, or host it on GitHub Pages.
+Plain static HTML/CSS/JS on GitHub Pages. Live: https://yusefamin.github.io/safir-site/
 
 ## Pages
 
-| File | Page |
-| --- | --- |
-| `index.html` | الرئيسية — Home |
-| `products.html` | منتجاتنا — Product catalog with category filter |
-| `story.html` | قصتنا والمصنع — About, timeline, factory, quality |
-| `contact.html` | اطلب عرض سعر — 3-step quote request form |
-| `en/*.html` | English versions of all four pages (left-to-right) |
+| Arabic | English | Page |
+| --- | --- | --- |
+| `index.html` | `en/index.html` | Home |
+| `solutions.html` | `en/solutions.html` | Nine solutions, from raw materials to rolls |
+| `about.html` | `en/about.html` | Who we are, heritage, vision, capabilities, quality, sustainability, industries |
+| `contact.html` | `en/contact.html` | 3-step quote request that sends via WhatsApp or email |
 
-The **EN / ع** button in the header switches language and keeps you on the same page.
+`products.html` and `story.html` redirect to the new pages so old links keep working.
 
-## Brand
+## Brand tokens
 
-- Olive `#354B1F` · Deep olive `#26361A` · Sage `#A9B47E` · Kraft `#D8CA98` · Cream `#F4EEDF` · Gold `#B58D4D`
-- Type: Readex Pro (Arabic), Jost (Latin), from Google Fonts
-- Logo mark: `assets/safir-s.webp` (PNG fallback in `assets/safir-s.png`)
+Safir Green `#1C6F3D` · Deep Green `#103D29` · Safir Gray `#8A8C8E` · Paper White `#F2F4F2` · Charcoal `#202A25`
+Type: Tajawal (Arabic), Montserrat (English), from Google Fonts.
+
+## Editing
+
+Copy lives in `_source/content.py` (Arabic and English side by side). Run `python3 _source/build.py .` to regenerate both languages (needs Jinja2), then copy images into `assets/`.
 
 ## Before going live
 
-- Replace every bracketed placeholder (`[٠٠]`, `[0000]`, `[sales@safir.sa]`, phone, address, commercial registration, certificate logos, leadership photo and quote) with real details.
-- Confirm the product list matches Safir's actual range.
-- Connect the quote form and newsletter field to a real backend or form service; they don't submit anywhere yet.
-- Placeholders appear in both languages: update the Arabic pages and the matching `en/` pages.
-- Canonical and hreflang links point to `https://yusefamin.github.io/safir-site/`. If you move to a custom domain, update those `<link>` tags in every page's `<head>`.
-
-## Notes
-
-Scroll-linked animations use CSS scroll-driven animations (Chrome/Edge). Other browsers show the full content without those effects. Motion is disabled for visitors who prefer reduced motion.
-
-## Deploy to GitHub Pages
-
-Settings → Pages → Source: *Deploy from a branch* → `main` / root.
+- Replace the WhatsApp number and sales email at the top of `assets/site.js` (`SAFIR_WA`, `SAFIR_EMAIL`) and the "to be added" text in `_source/content.py`.
+- Add a location map on the contact page.
+- Photos are cropped from the company profile PDF; swap in original high-resolution files when available.

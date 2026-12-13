@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.nav_solutions }}</p>
+      <h1>{{ t.solutions_title }}</h1>
+      <p>{{ t.solutions_lead }}</p>
+    </div>
+  </div>
+</section>
+<nav class="chips" aria-label="{{ t.solutions_title }}">
+  <div class="wrap">{% for s in t.solutions %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}</div>
+</nav>
+<div class="wrap">
+{% for gid, gname in t.groups %}
+  <section class="group section" aria-labelledby="g-{{ gid }}">
+    <h2 class="group-title" id="g-{{ gid }}">{{ gname }}</h2>
+    {% for s in t.solutions if s.g == gid %}
+    <article class="sol" id="{{ s.id }}">
+      <div class="sol-media">
+        <img src="{{ img }}img/{{ s.img }}.webp" alt="{{ s.title }}" loading="lazy">{% if s.img2 %}<img src="{{ img }}img/{{ s.img2 }}.webp" alt="" loading="lazy">{% endif %}
+      </div>
+      <div>
+        <h3>{{ s.title }}</h3>
+        <p class="head">{{ s.head }}</p>
+        <div class="prose">{% for p in s.p %}<p>{{ p }}</p>{% endfor %}</div>
+        <a class="btn btn-quiet" href="{{ link('contact') }}" data-quote data-subject="{{ s.title }}">{{ t.cta_quote }}</a>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+{% endfor %}
+</div>
+<section class="section capabilities" aria-labelledby="ch">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ch">{{ t.cap_title }}</h2><p>{{ t.cap_p }}</p></div>
+    <ul class="cap-list">{% for c in t.cap_list %}<li>{{ c }}</li>{% endfor %}</ul>
+  </div>
+</section>
+{% include "closing.html" %}
+{% endblock %}

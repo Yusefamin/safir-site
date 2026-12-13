@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1"><span>{{ t.hero_title_1 }}</span><span class="l2">{{ t.hero_title_2 }}</span></h1>
+      <ul class="services">{% for s in t.hero_services %}<li>{{ s }}</li>{% endfor %}</ul>
+      <p class="lead">{{ t.hero_lead }}</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="{{ link('solutions') }}">{{ t.cta_solutions }}</a>
+        <a class="btn btn-quiet" href="{{ link('contact') }}" data-quote>{{ t.cta_quote }}</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet">
+        <defs><clipPath id="leaf"><path d="M34 548 C82 300 292 96 572 38 L540 446 C356 440 176 480 34 548 Z"/></clipPath></defs>
+        <g clip-path="url(#leaf)"><image class="hero-photo" href="{{ img }}img/hero.webp" x="0" y="20" width="620" height="540" preserveAspectRatio="xMidYMid slice"/></g>
+        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M52 574 C214 496 388 470 560 470 L592 52"/>
+        <path class="sheet-line" pathLength="1" stroke="#8A8C8E" d="M78 594 C238 520 410 496 578 496 L612 70"/>
+        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M104 612 C262 544 432 522 596 522 L632 90"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="ledger" aria-label="{{ t.cap_title }}">
+  <div class="wrap">
+    <dl>
+      <div><dt>{{ t.stat_1_l }}</dt><dd data-count="1975">{{ t.stat_1_v }}</dd></div>
+      <div><dt>{{ t.stat_2_l }}</dt><dd data-count="5411">{{ t.stat_2_v }}</dd></div>
+      <div><dt>{{ t.stat_3_l }}</dt><dd data-count="100">{{ t.stat_3_v }}</dd></div>
+      <div><dt>{{ t.stat_4_l }}</dt><dd data-count="50">{{ t.stat_4_v }}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section heritage" aria-labelledby="hh">
+  <div class="wrap">
+    <div>
+      <h2 id="hh">{{ t.heritage_title }}</h2>
+      <div class="prose">{% for p in t.heritage_p %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+    <figure>
+      <img src="{{ img }}img/printing.webp" alt="" loading="lazy" width="1150" height="512">
+      <div class="since"><small>{{ t.stat_1_l }}</small><b>1975</b></div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ph">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="ph">{{ t.process_title }}</h2>
+      <p>{{ t.process_lead }}</p>
+    </div>
+    <div class="process" data-process>
+      <figure class="process-frame">
+        {% for s in t.steps %}<img src="{{ img }}img/{{ s[2] }}.webp" alt="{{ s[0] }}" loading="lazy"{% if loop.first %} class="on"{% endif %}>{% endfor %}
+      </figure>
+      <div>
+        <ol class="steps"><span class="rail" aria-hidden="true"></span>
+          {% for s in t.steps %}<li class="step{% if loop.first %} on{% endif %}"><button type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}"><span class="n">{{ '%02d' % loop.index }}</span><span class="t">{{ s[0] }}</span><span class="d">{{ s[1] }}</span></button></li>
+          {% endfor %}
+        </ol>
+        <p class="process-note">{{ t.process_note }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white" aria-labelledby="sh">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="sh">{{ t.solutions_title }}</h2>
+      <p>{{ t.solutions_lead }} <a href="{{ link('solutions') }}">{{ t.solutions_all }}</a></p>
+    </div>
+    <div class="index" data-index>
+      <div class="index-groups">
+        {% for gid, gname in t.groups %}<div class="index-group">
+          <h3>{{ gname }}</h3>
+          <ul>{% for s in t.solutions if s.g == gid %}
+            <li><a href="{{ link('solutions') }}#{{ s.id }}" data-img="{{ s.img }}"><b>{{ s.title }}</b><span>{{ s.short }}</span><i><img src="{{ img }}img/{{ s.img }}.webp" alt="" loading="lazy"></i></a></li>{% endfor %}
+          </ul>
+        </div>{% endfor %}
+      </div>
+      <figure class="index-preview" aria-hidden="true">
+        {% for s in t.solutions %}<img src="{{ img }}img/{{ s.img }}.webp" alt="" loading="lazy" data-for="{{ s.img }}"{% if loop.first %} class="on"{% endif %}>{% endfor %}
+        <figcaption>{{ t.solutions[0].title }}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section advantages" aria-labelledby="ah">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ah">{{ t.adv_title }}</h2></div>
+    <ul class="adv-grid">{% for a in t.advantages %}<li><h3>{{ a[0] }}</h3><p>{{ a[1] }}</p></li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="section industries" aria-labelledby="ih">
+  <div class="wrap">
+    <figure><img src="{{ img }}img/industries.webp" alt="" loading="lazy" width="1400" height="377"></figure>
+    <div>
+      <h2 id="ih">{{ t.ind_title }}</h2>
+      <p>{{ t.ind_p }}</p>
+      <ul class="tags">{% for i in t.industries %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+{% include "closing.html" %}
+{% endblock %}

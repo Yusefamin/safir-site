@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.nav_about }}</p>
+      <h1>{{ t.about_title }}</h1>
+      <p>{{ t.about_p[0] }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="ledger" aria-label="{{ t.cap_title }}">
+  <div class="wrap">
+    <dl>
+      <div><dt>{{ t.stat_1_l }}</dt><dd data-count="1975">{{ t.stat_1_v }}</dd></div>
+      <div><dt>{{ t.stat_2_l }}</dt><dd data-count="5411">{{ t.stat_2_v }}</dd></div>
+      <div><dt>{{ t.stat_3_l }}</dt><dd data-count="100">{{ t.stat_3_v }}</dd></div>
+      <div><dt>{{ t.stat_4_l }}</dt><dd data-count="50">{{ t.stat_4_v }}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="wh">
+  <div class="wrap split">
+    <figure><img src="{{ img }}img/who.webp" alt="" loading="lazy" style="object-position:30% 50%"></figure>
+    <div>
+      <h2 id="wh">{{ t.about_do }}</h2>
+      <div class="prose">{% for p in t.about_p[1:] %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section heritage" aria-labelledby="hh">
+  <div class="wrap">
+    <div>
+      <h2 id="hh">{{ t.heritage_title }}</h2>
+      <div class="prose">{% for p in t.heritage_p %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+    <figure><img src="{{ img }}img/printing-2.webp" alt="" loading="lazy"><div class="since"><small>{{ t.stat_1_l }}</small><b>1975</b></div></figure>
+  </div>
+</section>
+
+<section class="section" aria-label="{{ t.vmv_title }}">
+  <div class="wrap vmv">
+    <article><h3>{{ t.vision_t }}</h3><p>{{ t.vision }}</p></article>
+    <article><h3>{{ t.mission_t }}</h3><p>{{ t.mission }}</p></article>
+    <article><h3>{{ t.values_t }}</h3><dl>{% for v in t.value_items %}<div><dt>{{ v[0] }}</dt><dd>{{ v[1] }}</dd></div>{% endfor %}</dl></article>
+  </div>
+</section>
+
+<section class="section capabilities" aria-labelledby="ch">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ch">{{ t.cap_title }}</h2><p>{{ t.cap_p }}</p></div>
+    <ul class="cap-list">{% for c in t.cap_list %}<li>{{ c }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="section white" id="quality" aria-labelledby="qh">
+  <div class="wrap split">
+    <figure><img src="{{ img }}img/quality.webp" alt="" loading="lazy"></figure>
+    <div>
+      <h2 id="qh">{{ t.quality_title }}</h2>
+      <p class="head">{{ t.quality_head }}</p>
+      <div class="prose">{% for p in t.quality_p %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rh">
+  <div class="wrap split rev">
+    <figure><img src="{{ img }}img/resources.webp" alt="" loading="lazy"></figure>
+    <div>
+      <h2 id="rh">{{ t.res_title }}</h2>
+      <p class="head">{{ t.res_head }}</p>
+      <div class="prose">{% for p in t.res_p %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section industries white" aria-labelledby="ih">
+  <div class="wrap">
+    <figure><img src="{{ img }}img/industries.webp" alt="" loading="lazy"></figure>
+    <div>
+      <h2 id="ih">{{ t.ind_title }}</h2>
+      <p>{{ t.ind_p }}</p>
+      <ul class="tags">{% for i in t.industries %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section advantages" aria-labelledby="ah">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="ah">{{ t.adv_title }}</h2></div>
+    <ul class="adv-grid">{% for a in t.advantages %}<li><h3>{{ a[0] }}</h3><p>{{ a[1] }}</p></li>{% endfor %}</ul>
+  </div>
+</section>
+{% include "closing.html" %}
+{% endblock %}

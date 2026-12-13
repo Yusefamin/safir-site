@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.cta_quote }}</p>
+      <h1>{{ t.contact_title }}</h1>
+      <p>{{ t.contact_lead }}</p>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap contact">
+    <div class="info">
+      <a class="info-card wa" href="#" data-wa target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span><small>{{ t.phone_t }}</small><b>{{ t.phone_ph }}</b></span></a>
+      <a class="info-card" href="#" data-mail><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span><small>{{ t.email_t }}</small><b>{{ t.email_ph }}</b></span></a>
+      <div class="info-card"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>{{ t.addr_t }}</small><b>{{ t.addr }}</b></span></div>
+      <p class="info-meta">{{ t.postal }}<br>{{ t.cr }}<br>{{ t.area }}</p>
+      <div class="map">{{ t.map_ph }}</div>
+    </div>
+
+    <form class="form-card form" novalidate data-form>
+      <ol class="progress" aria-hidden="true">{% for n in t.step_names %}<li{% if loop.first %} class="lit"{% endif %}>{{ loop.index }}. {{ n }}</li>{% endfor %}</ol>
+
+      <fieldset class="fs on" data-step="1">
+        <legend>{{ t.step_names[0] }}</legend>
+        <div class="row2">
+          <div class="field"><label for="f1">{{ t.f_company }}</label><input id="f1" name="company" autocomplete="organization"></div>
+          <div class="field"><label for="f2">{{ t.f_name }}</label><input id="f2" name="name" autocomplete="name"></div>
+          <div class="field"><label for="f3">{{ t.f_phone }}</label><input id="f3" name="phone" type="tel" dir="ltr" placeholder="+966 5X XXX XXXX" autocomplete="tel"></div>
+          <div class="field"><label for="f4">{{ t.f_email }}</label><input id="f4" name="email" type="email" dir="ltr" autocomplete="email"></div>
+          <div class="field"><label for="f5">{{ t.f_sector }}</label><select id="f5" name="sector">{% for i in t.industries %}<option>{{ i }}</option>{% endfor %}<option>{{ t.f_other }}</option></select></div>
+          <div class="field"><label for="f6">{{ t.f_city }}</label><input id="f6" name="city" placeholder="{{ t.f_city_ph }}"></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="fs" data-step="2">
+        <legend>{{ t.f_need }}</legend>
+        <p style="color:var(--ink-2);margin-top:-8px">{{ t.f_need_hint }}</p>
+        <div class="checks">{% for s in t.solutions %}<label class="check"><input type="checkbox" name="need" value="{{ s.title }}"> {{ s.title }}</label>{% endfor %}</div>
+      </fieldset>
+
+      <fieldset class="fs" data-step="3">
+        <legend>{{ t.step_names[2] }}</legend>
+        <div class="row2">
+          <div class="field"><label for="f7">{{ t.f_qty }}</label><input id="f7" name="qty" placeholder="{{ t.f_qty_ph }}"></div>
+          <div class="field"><label for="f8">{{ t.f_when }}</label><select id="f8" name="when">{% for o in t.f_when_opts %}<option>{{ o }}</option>{% endfor %}</select></div>
+        </div>
+        <div class="field"><label for="f9">{{ t.f_notes }}</label><textarea id="f9" name="notes" placeholder="{{ t.f_notes_ph }}"></textarea></div>
+      </fieldset>
+
+      <div class="form-nav">
+        <button class="btn btn-quiet" type="button" data-back hidden>{{ t.f_back }}</button>
+        <button class="btn btn-primary" type="button" data-next data-next-label="{{ t.f_next }}" data-send-label="{{ t.f_send }}">{{ t.f_next }}</button>
+      </div>
+
+      <div class="done" role="status">
+        <img src="{{ img }}emblem.webp" alt="">
+        <h2>{{ t.done_t }}</h2>
+        <p>{{ t.done_p }}</p>
+        <div class="ctas"><button class="btn btn-primary" type="button" data-resend>{{ t.done_again }}</button><button class="btn btn-quiet" type="button" data-reset>{{ t.done_new }}</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

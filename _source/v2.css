@@ -136,7 +136,7 @@ html[dir="ltr"] .band{transform:rotate(1.2deg)}
 .mani-wrap{max-width:1200px;margin:0 auto;padding:180px 40px 160px}
 .mani{margin-top:40px;font-size:46px;line-height:1.6;font-weight:500}
 html[lang="en"] .mani{font-size:42px;line-height:1.35}
-.mani .hl{color:var(--green);font-weight:800}
+.mani .mhl{color:var(--green);font-weight:800}
 
 /* range cards */
 .range{background:#fff}

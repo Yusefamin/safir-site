@@ -53,7 +53,7 @@
 
 <section class="mani-wrap" aria-labelledby="mh">
   <div class="lbl" id="mh"><span class="lat">{{ t.n1 }}</span><span class="ln2"></span>{{ t.mani_label }}</div>
-  <p class="mani">{% for w in mani_words %}<span class="w{{ ' hl' if w[1] else '' }}">{{ w[0] }}</span> {% endfor %}</p>
+  <p class="mani">{% for w in mani_words %}<span class="w{{ ' mhl' if w[1] else '' }}">{{ w[0] }}</span> {% endfor %}</p>
 </section>
 
 <section class="sec range" aria-labelledby="rh">

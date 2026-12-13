@@ -1,43 +1,89 @@
 {% extends "base.html" %}
+{% set cardcls = ['c-t','c-d','c-g','c-w','c-y','c-d','c-g','c-t','c-w'] %}
 {% block main %}
-<section class="page-head">
-  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
-  <div class="wrap">
+<section style="padding:70px 0 100px">
+  <div class="wrap two" style="display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center">
     <div>
-      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.nav_solutions }}</p>
-      <h1>{{ t.solutions_title }}</h1>
-      <p>{{ t.solutions_lead }}</p>
+      <p class="crumbs h-in"><a href="{{ link('index') }}">{{ t.nav_home }}</a> <span style="margin:0 8px">/</span> <b>{{ t.nav_solutions }}</b></p>
+      <h1 class="h-in d1" style="margin-top:26px;font-size:100px;line-height:1.08;font-weight:800">{{ t.sol_h1 }}<br><span class="lt">{{ t.sol_h2 }}</span></h1>
+      <p class="h-in d2" style="margin-top:26px;font-size:19px;line-height:1.9;max-width:540px;color:var(--ink2)">{{ t.about_p[1] }}</p>
+    </div>
+    <div class="hide-m" style="position:relative;height:460px" aria-hidden="true">
+      <div class="fan f1" style="background:#103D29"></div>
+      <div class="fan f2" style="background:#1C6F3D"></div>
+      <div class="fan f3" style="background:#8A8C8E"></div>
+      <div class="fan f4" style="background:#CFE3D6"></div>
+      <div class="fan f5" style="background:#fff;display:flex;align-items:flex-start;justify-content:center;padding-top:22px"><img src="{{ a }}emblem.webp" alt="" style="width:76px"></div>
+      <div style="position:absolute;bottom:22px;left:50%;margin-left:-12px;width:24px;height:24px;border-radius:50%;background:var(--paper);border:4px solid var(--deep)"></div>
     </div>
   </div>
 </section>
-<nav class="chips" aria-label="{{ t.solutions_title }}">
-  <div class="wrap">{% for s in t.solutions %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}</div>
-</nav>
-<div class="wrap">
-{% for gid, gname in t.groups %}
-  <section class="group section" aria-labelledby="g-{{ gid }}">
-    <h2 class="group-title" id="g-{{ gid }}">{{ gname }}</h2>
-    {% for s in t.solutions if s.g == gid %}
-    <article class="sol" id="{{ s.id }}">
-      <div class="sol-media">
-        <img src="{{ img }}img/{{ s.img }}.webp" alt="{{ s.title }}" loading="lazy">{% if s.img2 %}<img src="{{ img }}img/{{ s.img2 }}.webp" alt="" loading="lazy">{% endif %}
-      </div>
-      <div>
-        <h3>{{ s.title }}</h3>
-        <p class="head">{{ s.head }}</p>
-        <div class="prose">{% for p in s.p %}<p>{{ p }}</p>{% endfor %}</div>
-        <a class="btn btn-quiet" href="{{ link('contact') }}" data-quote data-subject="{{ s.title }}">{{ t.cta_quote }}</a>
-      </div>
-    </article>
-    {% endfor %}
-  </section>
-{% endfor %}
-</div>
-<section class="section capabilities" aria-labelledby="ch">
+
+<section style="padding:0 0 140px" data-filter>
   <div class="wrap">
-    <div class="sec-head"><h2 id="ch">{{ t.cap_title }}</h2><p>{{ t.cap_p }}</p></div>
-    <ul class="cap-list">{% for c in t.cap_list %}<li>{{ c }}</li>{% endfor %}</ul>
+    <div class="filterbar">
+      <div role="group" aria-label="{{ t.solutions_title }}" style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="flt" type="button" data-g="all" aria-pressed="true">{{ t.all }}</button>
+        {% for gid, gname in t.groups %}<button class="flt" type="button" data-g="{{ gid }}" aria-pressed="false">{{ gname }}</button>{% endfor %}
+      </div>
+      <div style="font-size:15px;color:var(--ink2)" aria-live="polite"><span data-count>{{ t.solutions | length }}</span> {{ t.count_word }}</div>
+    </div>
+    <div class="cards" style="margin-top:30px">
+      {% for s in t.solutions %}<a class="card pc {{ cardcls[loop.index0] }}" data-g="{{ s.g }}" href="#{{ s.id }}" style="animation-delay:{{ loop.index0 * 0.06 }}s">
+        <div class="top"><span class="no">{{ '%02d' % loop.index }}</span><span class="tag">{% for gid, gname in t.groups if gid == s.g %}{{ gname }}{% endfor %}</span></div>
+        <div class="ph"><img src="{{ a }}img/{{ s.img }}.webp" alt="" loading="lazy"></div>
+        <div><h3>{{ s.title }}</h3><p>{{ s.head }}</p></div>
+      </a>{% endfor %}
+    </div>
   </div>
 </section>
-{% include "closing.html" %}
+
+<section class="sec on-deep" aria-labelledby="rawh">
+  <div class="wrap feat">
+    <div class="rv" style="position:relative;height:520px;display:grid;place-items:center">
+      <div class="bigroll spin" style="animation-duration:40s"></div>
+      <div style="position:absolute;bottom:40px;inset-inline-end:0;background:#fff;color:var(--deep);border-radius:16px;padding:16px 22px;font-size:14px"><div style="color:var(--ink2)">{{ t.raw_label }}</div><div style="font-size:20px;font-weight:700">{{ t.solutions[0].short }}</div></div>
+    </div>
+    <div class="rv">
+      <div class="lbl"><span class="lat">01</span><span class="ln2"></span>{{ t.raw_label }}</div>
+      <h2 class="big" id="rawh" style="color:#fff">{{ t.raw_h1 }}<br><span class="lt" style="color:var(--mint)">{{ t.raw_h2 }}</span></h2>
+      <p style="margin-top:22px;font-size:18px;line-height:1.9;max-width:540px">{{ t.solutions[0].p[1] }}</p>
+      <dl>{% for d in t.raw_dl %}<div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd></div>{% endfor %}</dl>
+      <a class="btn btn-w" href="{{ link('contact') }}" data-quote data-subject="{{ t.solutions[0].title }}" style="margin-top:40px">{{ t.raw_cta }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="dh">
+  <div class="wrap">
+    <div class="rv">
+      <div class="lbl"><span class="lat">02</span><span class="ln2"></span>{{ t.detail_label }}</div>
+      <h2 class="big" id="dh" style="font-size:64px">{{ t.detail_h }} <span class="lt">{{ t.detail_h2 }}</span></h2>
+    </div>
+    <div class="details">
+      {% for s in t.solutions %}<details class="sd" id="{{ s.id }}"{% if loop.first %} open{% endif %}>
+        <summary><img src="{{ a }}img/{{ s.img }}.webp" alt=""><div><h3>{{ s.title }}</h3><small>{{ s.short }}</small></div><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="sd-body">
+          <div class="ims"><img src="{{ a }}img/{{ s.img }}.webp" alt="{{ s.title }}" loading="lazy">{% if s.img2 %}<img src="{{ a }}img/{{ s.img2 }}.webp" alt="" loading="lazy">{% endif %}</div>
+          <div><div class="head">{{ s.head }}</div>{% for p in s.p %}<p>{{ p }}</p>{% endfor %}<a class="btn btn-o" href="{{ link('contact') }}" data-quote data-subject="{{ s.title }}">{{ t.cta_quote }}</a></div>
+        </div>
+      </details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="c3h">
+  <div class="wrap">
+    <div class="rv" style="text-align:center"><h2 class="big" id="c3h" style="font-size:64px">{{ t.cap3_h1 }} <span class="lt">{{ t.cap3_h2 }}</span></h2></div>
+    <div class="cap3">
+      {% set cs = [('#fff','var(--deep)','#E3ECE6','#103D29'),('var(--deep)','#fff','#1C6F3D','#fff'),('#CFE3D6','var(--deep)','#fff','#103D29')] %}
+      {% set ics = ['<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/>','<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>','<path d="M3 8h18v12H3zM7 8V5h10v3"/>'] %}
+      {% for c in t.cap3 %}<article class="rv" style="background:{{ cs[loop.index0][0] }};color:{{ cs[loop.index0][1] }};{{ 'box-shadow:inset 0 0 0 1px var(--line)' if loop.first }}"><div class="ic" style="background:{{ cs[loop.index0][2] }}"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{ cs[loop.index0][3] }}" stroke-width="1.7" stroke-linejoin="round">{{ ics[loop.index0] | safe }}</svg></div><h3>{{ c[0] }}</h3><p style="opacity:.85">{{ c[1] }}</p></article>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 120px">
+  <div class="wrap"><div class="cta-band rv"><h2>{{ t.custom_h1 }}<br><span class="lt">{{ t.custom_h2 }}</span></h2><a class="btn btn-w" href="{{ link('contact') }}" data-quote>{{ t.custom_cta }}</a></div></div>
+</section>
 {% endblock %}

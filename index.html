@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="no-js">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,6 @@
 <meta name="theme-color" content="#103D29">
 <meta property="og:title" content="سفير — حلول ورقية متكاملة">
 <meta property="og:description" content="مصنع سفير للمنتجات الورقية في الرياض منذ 1975: استيراد وتوريد المواد الخام الورقية، الطباعة الأوفست، العلب الفاخرة والكرتونية، الأكياس الورقية، رولات الكاش والملصقات.">
-<meta property="og:image" content="https://yusefamin.github.io/safir-site/assets/img/hero.webp">
 <meta property="og:locale" content="ar_SA">
 <link rel="canonical" href="https://yusefamin.github.io/safir-site/">
 <link rel="alternate" hreflang="ar" href="https://yusefamin.github.io/safir-site/">
@@ -17,13 +16,13 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap">
+<link rel="stylesheet" href="assets/v2.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-<header class="site-head">
+<header class="head">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="assets/logo.webp" alt="مصنع سفير للمنتجات الورقية" width="900" height="319"></a>
     <nav class="nav" id="nav" aria-label="القائمة">
@@ -33,9 +32,9 @@
       <a href="about.html#quality">الجودة والاستدامة</a>
       <a href="contact.html">تواصل معنا</a>
     </nav>
-    <div class="head-actions">
-      <a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="Switch to English">English</a>
-      <a class="btn btn-primary" href="contact.html" data-quote>اطلب عرض سعر</a>
+    <div class="hact">
+      <a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="btn btn-g" href="contact.html" data-quote>اطلب عرض سعر</a>
       <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="القائمة"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -44,161 +43,236 @@
 <main id="main">
 
 <section class="hero" aria-labelledby="h1">
-  <div class="wrap">
+  <svg class="grain" aria-hidden="true"><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .06 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .12 0"/></filter><rect width="100%" height="100%" filter="url(#g1)"/></svg>
+  <div class="ghost" aria-hidden="true">SAFIR</div>
+  <div class="wrap hero-grid">
     <div>
-      <h1 id="h1"><span>حلول ورقية</span><span class="l2">متكاملة</span></h1>
-      <ul class="services"><li>استيراد المواد الخام</li><li>الطباعة</li><li>التصنيع</li><li>التوريد</li></ul>
-      <p class="lead">من الورق الخام إلى المنتج النهائي، نستورد ونجهّز ونطبع ونصنّع في منشأة واحدة بالمدينة الصناعية الثانية في الرياض.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="solutions.html">اكتشف حلولنا</a>
-        <a class="btn btn-quiet" href="contact.html" data-quote>اطلب عرض سعر</a>
+      <h1 id="h1"><span class="h-in d1">حلول ورقية</span><span class="h-in d2 lt">متكاملة</span></h1>
+      <p class="lead h-in d3">من الورق الخام إلى المنتج النهائي، نستورد ونجهّز ونطبع ونصنّع في منشأة واحدة بالمدينة الصناعية الثانية في الرياض.</p>
+      <div class="ctas h-in d4">
+        <a class="btn btn-g" href="solutions.html">اكتشف حلولنا <svg class="arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <a class="btn btn-o" href="contact.html" data-quote>اطلب عرض سعر</a>
+      </div>
+      <div class="hstats h-in d5">
+        <div><b>1975</b><span>عام التأسيس</span></div>
+        <div><b>5,411</b><span>م² مساحة المصنع</span></div>
+        <div><b>+100</b><span>موظف</span></div>
+        <div><b>50</b><span>طن متوسط شهري</span></div>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet">
-        <defs><clipPath id="leaf"><path d="M34 548 C82 300 292 96 572 38 L540 446 C356 440 176 480 34 548 Z"/></clipPath></defs>
-        <g clip-path="url(#leaf)"><image class="hero-photo" href="assets/img/hero.webp" x="0" y="20" width="620" height="540" preserveAspectRatio="xMidYMid slice"/></g>
-        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M52 574 C214 496 388 470 560 470 L592 52"/>
-        <path class="sheet-line" pathLength="1" stroke="#8A8C8E" d="M78 594 C238 520 410 496 578 496 L612 70"/>
-        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M104 612 C262 544 432 522 596 522 L632 90"/>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<section class="ledger" aria-label="قدراتنا التشغيلية">
-  <div class="wrap">
-    <dl>
-      <div><dt>عام التأسيس</dt><dd data-count="1975">1975</dd></div>
-      <div><dt>م² مساحة المصنع</dt><dd data-count="5411">5,411</dd></div>
-      <div><dt>موظف</dt><dd data-count="100">+100</dd></div>
-      <div><dt>طن متوسط شهري</dt><dd data-count="50">50</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="section heritage" aria-labelledby="hh">
-  <div class="wrap">
-    <div>
-      <h2 id="hh">إرث صناعي يمتد لأكثر من خمسة عقود</h2>
-      <div class="prose"><p>منذ انطلاقته عام 1975، يواصل مصنع سفير للمنتجات الورقية مسيرته في قطاع الورق والطباعة والتغليف، مستنداً إلى خبرة صناعية ممتدة، وقدرات تشغيلية متكاملة، وتوجّه مستمر نحو التطوير.</p><p>على مدار هذه المسيرة، عملنا على بناء منظومة صناعية تجمع بين استيراد المواد الخام وتجهيزها، وتقنيات الطباعة والتصنيع، وصولاً إلى إنتاج حلول ورقية وتغليفية تلبي متطلبات المصانع والشركات والعلامات التجارية في السوق المحلي والأسواق الخارجية.</p><p>نؤمن بأن الصناعة المتقنة تبدأ من اختيار المادة الخام، وتكتمل بدقة التنفيذ وجودة المنتج النهائي.</p></div>
-    </div>
-    <figure>
-      <img src="assets/img/printing.webp" alt="" loading="lazy" width="1150" height="512">
-      <div class="since"><small>عام التأسيس</small><b>1975</b></div>
-    </figure>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="ph">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="ph">من المادة الخام إلى المنتج النهائي</h2>
-      <p>في سفير، تتكامل مراحل العمل ضمن منظومة صناعية واحدة، تبدأ بتوفير المواد الخام الورقية وتجهيزها بالمقاسات المطلوبة، وتمر بعمليات الطباعة والتشكيل والتصنيع، وصولاً إلى فحص المنتجات وتجهيزها للتسليم.</p>
-    </div>
-    <div class="process" data-process>
-      <figure class="process-frame">
-        <img src="assets/img/raw.webp" alt="استيراد الورق" loading="lazy" class="on"><img src="assets/img/converting.webp" alt="تجهيز وقص الخامات" loading="lazy"><img src="assets/img/printing.webp" alt="الطباعة" loading="lazy"><img src="assets/img/postpress.webp" alt="التشكيل والتصنيع" loading="lazy"><img src="assets/img/quality.webp" alt="فحص الجودة" loading="lazy"><img src="assets/img/quality-2.webp" alt="التخزين والتوريد" loading="lazy">
-      </figure>
-      <div>
-        <ol class="steps"><span class="rail" aria-hidden="true"></span>
-          <li class="step on"><button type="button" aria-pressed="true"><span class="n">01</span><span class="t">استيراد الورق</span><span class="d">خامات ورقية مختارة بمقاسات وسماكات متنوعة.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">02</span><span class="t">تجهيز وقص الخامات</span><span class="d">قص الرولات وتحويلها إلى المقاسات المطلوبة.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">03</span><span class="t">الطباعة</span><span class="d">طباعة أوفست بأربعة وخمسة ألوان.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">04</span><span class="t">التشكيل والتصنيع</span><span class="d">قص بالقوالب، تشكيل، طي ولصق.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">05</span><span class="t">فحص الجودة</span><span class="d">معاينة الخامات ومتابعة الإنتاج وفحص المنتج.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">06</span><span class="t">التخزين والتوريد</span><span class="d">مستودعات للخام والمنتج النهائي، ونقل وتوزيع.</span></button></li>
-          
-        </ol>
-        <p class="process-note">يمنحنا هذا التكامل مرونة في التعامل مع المتطلبات الفنية المختلفة، ويساعدنا على ضبط الجودة والتكاليف وتحقيق كفاءة أعلى في تنفيذ الطلبات.</p>
+    <div class="heroart" aria-hidden="true">
+      <div class="sheet-a sA"></div>
+      <div class="sheet-b sB"></div>
+      <div class="sheet-c sC"></div>
+      <img class="hero-mark floatS" src="assets/emblem.webp" alt="">
+      <div class="roundel">
+        <svg class="spin" viewBox="0 0 200 200" width="180" height="180">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <circle cx="100" cy="100" r="98" fill="#103D29"/>
+          <text fill="#C9DACF" font-size="17" font-family="Tajawal, sans-serif" font-weight="700" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="25%">صُنع في السعودية</textPath></text>
+          <text fill="#C9DACF" font-size="12.5" font-family="Montserrat, sans-serif" font-weight="600" letter-spacing="1.6" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="75%">MADE IN SAUDI ARABIA</textPath></text>
+          <text fill="#9FD3B2" font-size="14" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="50%">✦</textPath></text>
+          <text fill="#9FD3B2" font-size="14" direction="ltr"><textPath href="#circ" startOffset="0.4%">✦</textPath></text>
+        </svg>
+        <div class="c"><img src="assets/emblem-white.webp" alt=""></div>
       </div>
+      <div class="rollcard hide-m"><i></i><div><small>من البكرة الأم</small><b>حتى المنتج النهائي</b></div></div>
     </div>
   </div>
 </section>
 
-<section class="section white" aria-labelledby="sh">
+<section class="band" aria-label="حلولنا">
+  <div class="marq"><span>استيراد وتوريد المواد الخام</span><span class="st" aria-hidden="true">✦</span><span>تجهيز الورق وقصه</span><span class="st" aria-hidden="true">✦</span><span>الطباعة الأوفست</span><span class="st" aria-hidden="true">✦</span><span>عمليات ما بعد الطباعة</span><span class="st" aria-hidden="true">✦</span><span>العلب الفاخرة والكرتون المقوى</span><span class="st" aria-hidden="true">✦</span><span>العلب الورقية والكرتونية</span><span class="st" aria-hidden="true">✦</span><span>الأكياس الورقية والقماشية</span><span class="st" aria-hidden="true">✦</span><span>رولات الكاش</span><span class="st" aria-hidden="true">✦</span><span>رولات الملصقات</span><span class="st" aria-hidden="true">✦</span><span>استيراد وتوريد المواد الخام</span><span class="st" aria-hidden="true">✦</span><span>تجهيز الورق وقصه</span><span class="st" aria-hidden="true">✦</span><span>الطباعة الأوفست</span><span class="st" aria-hidden="true">✦</span><span>عمليات ما بعد الطباعة</span><span class="st" aria-hidden="true">✦</span><span>العلب الفاخرة والكرتون المقوى</span><span class="st" aria-hidden="true">✦</span><span>العلب الورقية والكرتونية</span><span class="st" aria-hidden="true">✦</span><span>الأكياس الورقية والقماشية</span><span class="st" aria-hidden="true">✦</span><span>رولات الكاش</span><span class="st" aria-hidden="true">✦</span><span>رولات الملصقات</span><span class="st" aria-hidden="true">✦</span></div>
+</section>
+
+<section class="mani-wrap" aria-labelledby="mh">
+  <div class="lbl" id="mh"><span class="lat">٠١</span><span class="ln2"></span>مصنع سفير</div>
+  <p class="mani"><span class="w">منذ</span> <span class="w">انطلاقته</span> <span class="w">عام</span> <span class="w hl">1975،</span> <span class="w">يواصل</span> <span class="w">مصنع</span> <span class="w">سفير</span> <span class="w">مسيرته</span> <span class="w">في</span> <span class="w">قطاع</span> <span class="w">الورق</span> <span class="w">والطباعة</span> <span class="w">والتغليف،</span> <span class="w">مستنداً</span> <span class="w">إلى</span> <span class="w">خبرة</span> <span class="w">صناعية</span> <span class="w">ممتدة.</span> <span class="w">نؤمن</span> <span class="w">بأن</span> <span class="w">الصناعة</span> <span class="w">المتقنة</span> <span class="w">تبدأ</span> <span class="w">من</span> <span class="w">اختيار</span> <span class="w">المادة</span> <span class="w">الخام،</span> <span class="w">وتكتمل</span> <span class="w">بدقة</span> <span class="w">التنفيذ</span> <span class="w">وجودة</span> <span class="w">المنتج</span> <span class="w">النهائي.</span> </p>
+</section>
+
+<section class="sec range" aria-labelledby="rh">
   <div class="wrap">
-    <div class="sec-head">
-      <h2 id="sh">حلولنا</h2>
-      <p>تسعة مجالات تغطي سلسلة القيمة كاملة، من الخامة إلى العبوة. <a href="solutions.html">كل الحلول بالتفصيل</a></p>
+    <div class="range-head">
+      <div class="rv">
+        <div class="lbl"><span class="lat">٠٢</span><span class="ln2"></span>مجموعة سفير</div>
+        <h2 class="big" id="rh">تسعة حلول<br><span class="lt">من الخامة إلى العبوة.</span></h2>
+      </div>
+      <a class="btn btn-o rv" href="solutions.html">كل الحلول</a>
     </div>
-    <div class="index" data-index>
-      <div class="index-groups">
-        <div class="index-group">
-          <h3>المواد الخام والتجهيز</h3>
-          <ul>
-            <li><a href="solutions.html#raw-materials" data-img="raw"><b>استيراد وتوريد المواد الخام</b><span>إنفركوت ونيمبو، وخامات الكاش رول والاستيكر رول.</span><i><img src="assets/img/raw.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#converting" data-img="converting"><b>تجهيز الورق وقصه</b><span>قص وتحويل رولات الورق إلى المقاسات المطلوبة.</span><i><img src="assets/img/converting.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>الطباعة والتشطيب</h3>
-          <ul>
-            <li><a href="solutions.html#offset-printing" data-img="printing"><b>الطباعة الأوفست</b><span>مكائن أوفست بأربعة وخمسة ألوان، وورنيش للتغليف الغذائي.</span><i><img src="assets/img/printing.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#post-press" data-img="postpress"><b>عمليات ما بعد الطباعة</b><span>قص بالقوالب، بصمة، وطي ولصق حتى ثماني نقاط.</span><i><img src="assets/img/postpress.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>التغليف</h3>
-          <ul>
-            <li><a href="solutions.html#rigid-boxes" data-img="rigid"><b>العلب الفاخرة والكرتون المقوى</b><span>خط إنتاج آلي متكامل للعلب الفاخرة.</span><i><img src="assets/img/rigid.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#paperboard" data-img="paperboard"><b>العلب الورقية والكرتونية</b><span>علب مطوية وعلب مدمجة بالورق حسب التصميم.</span><i><img src="assets/img/paperboard.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#bags" data-img="bags"><b>الأكياس الورقية والقماشية</b><span>أكياس ورقية وقماشية ومدمجة للتجزئة والعلامات التجارية.</span><i><img src="assets/img/bags.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>الرولات</h3>
-          <ul>
-            <li><a href="solutions.html#cash-rolls" data-img="cash"><b>رولات الكاش</b><span>رولات لأنظمة نقاط البيع بمقاسات مختلفة.</span><i><img src="assets/img/cash.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#label-rolls" data-img="labels"><b>رولات الملصقات</b><span>ملصقات لاصقة للتسعير والباركود والتغليف.</span><i><img src="assets/img/labels.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
+    <div class="cards">
+      <a class="card c-t rv" href="solutions.html#raw-materials">
+        <div class="top"><span class="no">01</span><span class="tag">المواد الخام والتجهيز</span></div>
+        <div class="ph"><img src="assets/img/raw.webp" alt="" loading="lazy"></div>
+        <div><h3>استيراد وتوريد المواد الخام</h3><p>إنفركوت ونيمبو، وخامات الكاش رول والاستيكر رول.</p></div>
+      </a><a class="card c-d rv" href="solutions.html#converting">
+        <div class="top"><span class="no">02</span><span class="tag">المواد الخام والتجهيز</span></div>
+        <div class="ph"><img src="assets/img/converting.webp" alt="" loading="lazy"></div>
+        <div><h3>تجهيز الورق وقصه</h3><p>قص وتحويل رولات الورق إلى المقاسات المطلوبة.</p></div>
+      </a><a class="card c-g rv" href="solutions.html#offset-printing">
+        <div class="top"><span class="no">03</span><span class="tag">الطباعة والتشطيب</span></div>
+        <div class="ph"><img src="assets/img/printing.webp" alt="" loading="lazy"></div>
+        <div><h3>الطباعة الأوفست</h3><p>مكائن أوفست بأربعة وخمسة ألوان، وورنيش للتغليف الغذائي.</p></div>
+      </a><a class="card c-w rv" href="solutions.html#post-press">
+        <div class="top"><span class="no">04</span><span class="tag">الطباعة والتشطيب</span></div>
+        <div class="ph"><img src="assets/img/postpress.webp" alt="" loading="lazy"></div>
+        <div><h3>عمليات ما بعد الطباعة</h3><p>قص بالقوالب، بصمة، وطي ولصق حتى ثماني نقاط.</p></div>
+      </a><a class="card c-y rv" href="solutions.html#rigid-boxes">
+        <div class="top"><span class="no">05</span><span class="tag">التغليف</span></div>
+        <div class="ph"><img src="assets/img/rigid.webp" alt="" loading="lazy"></div>
+        <div><h3>العلب الفاخرة والكرتون المقوى</h3><p>خط إنتاج آلي متكامل للعلب الفاخرة.</p></div>
+      </a><a class="card c-d rv" href="solutions.html#paperboard">
+        <div class="top"><span class="no">06</span><span class="tag">التغليف</span></div>
+        <div class="ph"><img src="assets/img/paperboard.webp" alt="" loading="lazy"></div>
+        <div><h3>العلب الورقية والكرتونية</h3><p>علب مطوية وعلب مدمجة بالورق حسب التصميم.</p></div>
+      </a><a class="card c-g rv" href="solutions.html#bags">
+        <div class="top"><span class="no">07</span><span class="tag">التغليف</span></div>
+        <div class="ph"><img src="assets/img/bags.webp" alt="" loading="lazy"></div>
+        <div><h3>الأكياس الورقية والقماشية</h3><p>أكياس ورقية وقماشية ومدمجة للتجزئة والعلامات التجارية.</p></div>
+      </a><a class="card c-t rv" href="solutions.html#cash-rolls">
+        <div class="top"><span class="no">08</span><span class="tag">الرولات</span></div>
+        <div class="ph"><img src="assets/img/cash.webp" alt="" loading="lazy"></div>
+        <div><h3>رولات الكاش</h3><p>رولات لأنظمة نقاط البيع بمقاسات مختلفة.</p></div>
+      </a><a class="card c-w rv" href="solutions.html#label-rolls">
+        <div class="top"><span class="no">09</span><span class="tag">الرولات</span></div>
+        <div class="ph"><img src="assets/img/labels.webp" alt="" loading="lazy"></div>
+        <div><h3>رولات الملصقات</h3><p>ملصقات لاصقة للتسعير والباركود والتغليف.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="ph2">
+  <div class="wrap picker" data-picker>
+    <div class="rv">
+      <div class="lbl"><span class="lat">٠٣</span><span class="ln2"></span>الطباعة الأوفست</div>
+      <h2 class="big" id="ph2" style="font-size:64px">كم لوناً<br><span class="lt">يحتاجها تصميمك؟</span></h2>
+      <p style="margin-top:26px;font-size:18px;line-height:1.9;max-width:500px;color:var(--ink2)">نعتمد على مكائن طباعة أوفست حديثة بأربعة وخمسة ألوان، مع التركيز على دقة الألوان ووضوح التفاصيل. اختر لترى الفرق.</p>
+      <div class="opts" role="group" aria-label="الطباعة الأوفست"><button class="opt" type="button" aria-pressed="false" data-i="0" data-title="طباعة رباعية الألوان" data-desc="طباعة أوفست بأربعة ألوان، مع التركيز على دقة الألوان ووضوح التفاصيل والتناسق بين التصميم والمنتج النهائي." data-num="٤">٤ ألوان</button><button class="opt" type="button" aria-pressed="true" data-i="1" data-title="طباعة بخمسة ألوان" data-desc="مكائن طباعة بخمسة ألوان تتيح التعامل مع متطلبات الطباعة المختلفة، مع المحافظة على جودة المخرجات." data-num="٥">٥ ألوان</button><button class="opt" type="button" aria-pressed="false" data-i="2" data-title="طبقة ورنيش" data-desc="تجهيزات مخصصة لتطبيق الورنيش المستخدم في تطبيقات التغليف الغذائي." data-num="+">+ ورنيش</button></div>
+      <div class="pinfo" aria-live="polite"><b data-ptitle>طباعة بخمسة ألوان</b><span data-pdesc>مكائن طباعة بخمسة ألوان تتيح التعامل مع متطلبات الطباعة المختلفة، مع المحافظة على جودة المخرجات.</span></div>
+    </div>
+    <div class="pstage" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="psheet" data-sheet="0" style="background:#202A25"></div><div class="psheet" data-sheet="1" style="background:#00A7E1"></div><div class="psheet" data-sheet="2" style="background:#E6007E"></div><div class="psheet" data-sheet="3" style="background:#FFE100"></div><div class="psheet" data-sheet="4" style="background:#1C6F3D"></div><div class="psheet" data-sheet="5" style="background:rgba(255,255,255,.55)"></div>
+      <div class="pnum" data-pnum>٥</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec journey" aria-labelledby="jh">
+  <svg class="grain" aria-hidden="true" style="opacity:.6"><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .06 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .14 0"/></filter><rect width="100%" height="100%" filter="url(#g2)"/></svg>
+  <div class="wrap" style="position:relative">
+    <div class="rv" style="text-align:center">
+      <div class="lbl" style="justify-content:center"><span class="lat">٠٤</span><span class="ln2"></span>رحلة الورقة</div>
+      <h2 class="big" id="jh">من المادة الخام <span class="lt">إلى المنتج النهائي.</span></h2>
+      <p style="margin:22px auto 0;max-width:760px;font-size:18px;line-height:1.9;color:var(--ink2)">في سفير، تتكامل مراحل العمل ضمن منظومة صناعية واحدة، تبدأ بتوفير المواد الخام الورقية وتجهيزها بالمقاسات المطلوبة، وتمر بعمليات الطباعة والتشكيل والتصنيع، وصولاً إلى فحص المنتجات وتجهيزها للتسليم.</p>
+    </div>
+    <div class="jtrack">
+      <div class="jline hide-m"></div><div class="jfill gl hide-m"></div>
+      <div class="jdotrow hide-m"><div class="dot"></div></div>
+      <ol class="jsteps">
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 4 0 1016 0 8 4 0 10-16 0z"/><path d="M4 12v4c0 2.2 3.6 4 8 4s8-1.8 8-4v-4"/><ellipse cx="12" cy="12" rx="2.5" ry="1.2"/></svg></div><div class="n">01</div><h3>استيراد الورق</h3><p>خامات ورقية مختارة بمقاسات وسماكات متنوعة.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div><div class="n">02</div><h3>تجهيز وقص الخامات</h3><p>قص الرولات وتحويلها إلى المقاسات المطلوبة.</p></li>
+        <li class="rv"><div class="jico on"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9FD3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/></svg></div><div class="n">03</div><h3>الطباعة</h3><p>طباعة أوفست بأربعة وخمسة ألوان.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5-9 5-9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><div class="n">04</div><h3>التشكيل والتصنيع</h3><p>قص بالقوالب، تشكيل، طي ولصق.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div class="n">05</div><h3>فحص الجودة</h3><p>معاينة الخامات ومتابعة الإنتاج وفحص المنتج.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2zM14 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><div class="n">06</div><h3>التخزين والتوريد</h3><p>مستودعات للخام والمنتج النهائي، ونقل وتوزيع.</p></li>
+        
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="wh">
+  <div class="wrap">
+    <div class="two" style="display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:end">
+      <div class="rv">
+        <div class="lbl"><span class="lat">٠٥</span><span class="ln2"></span>لماذا سفير</div>
+        <h2 class="big" id="wh" style="font-size:64px">شريك تثق<br><span class="lt">بكل طبقة منه.</span></h2>
+      </div>
+      <p class="rv" style="font-size:18px;line-height:1.9;max-width:560px;color:var(--ink2)">نخدم المطابع ومصانع التغليف والشركات والمؤسسات والجهات الحكومية والعلامات التجارية، عبر منتجات وخدمات تجمع بين الجودة الفنية والمرونة التشغيلية والالتزام بمتطلبات العملاء.</p>
+    </div>
+    
+    <div class="bento">
+      <div class="tile t-d span2 rv"><img class="wm" src="assets/emblem-white.webp" alt=""><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9FD3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg><div><h3 style="font-size:30px">خبرة ممتدة منذ 1975</h3><p style="max-width:400px">إرث صناعي طويل يمنحنا فهماً عميقاً لمتطلبات سوق الورق والطباعة والتغليف.</p></div></div>
+      <div class="tile t-w rv"><div class="num">5,411</div><div><h3>م² مساحة المصنع</h3><p>المدينة الصناعية الثانية، حي الدوح، الرياض، المملكة العربية السعودية</p></div></div>
+      <div class="tile t-g rv"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><div><h3>تكامل مراحل العمل</h3><p>من استيراد الخام وتجهيزه إلى الطباعة والتصنيع والتوريد.</p></div></div>
+      <div class="tile t-y rv"><div class="num">50</div><div><h3>طن متوسط شهري</h3></div></div>
+      <div class="tile t-t rv"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg><div><h3>تجهيزات صناعية متطورة</h3><p>معدات وخطوط إنتاج حديثة تخدم مختلف مراحل التصنيع.</p></div></div>
+      <div class="tile t-dash span2 rv"><div><h3>حلول حسب متطلبات العميل</h3><p style="margin-top:10px;color:var(--ink2);max-width:380px">مرونة في المقاسات والخامات والتصاميم ومواصفات المنتج النهائي.</p></div><a class="btn btn-g" href="contact.html" data-quote>اطلب عرض سعر</a></div>
+      <div class="tile t-w rv"><div class="num">+100</div><div><h3>موظف</h3></div></div>
+      <div class="tile t-t rv"><h3>ثبات جودة الخامات</h3><p>الاهتمام بانتقاء المواد الخام والمحافظة على اتساق مواصفاتها.</p></div>
+      <div class="tile t-g rv"><h3>كفاءة التشغيل</h3><p>تخطيط عمليات الإنتاج والقص بما يسهم في تقليل الهدر وضبط التكاليف.</p></div>
+      <div class="tile t-d rv"><h3>التزام بالتنفيذ والتسليم</h3><p>متابعة الطلبات من التخطيط وحتى تجهيزها وتسليمها وفق المتطلبات المتفق عليها.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec on-deep" aria-labelledby="gh">
+  <div class="leaf" style="top:70%;inset-inline-end:12%;width:40px;height:40px;background:#1C6F3D"></div>
+  <div class="leaf" style="top:85%;inset-inline-end:44%;width:26px;height:26px;background:#8A8C8E;animation-duration:18s"></div>
+  <div class="leaf" style="top:60%;inset-inline-start:16%;width:34px;height:34px;background:#9FD3B2;opacity:.3;animation-duration:22s"></div>
+  <img src="assets/emblem-white.webp" alt="" style="position:absolute;inset-inline-start:-120px;top:50%;margin-top:-300px;width:560px;opacity:.08">
+  <div class="wrap" style="position:relative">
+    <div class="lbl rv"><span class="lat">٠٦</span><span class="ln2"></span>كفاءة الموارد</div>
+    <h2 class="big pl" id="gh" style="font-size:96px;color:#fff;max-width:900px">كفاءة أعلى،<br><span class="lt" style="color:var(--mint)">وهدر أقل.</span></h2>
+    <p class="rv" style="margin-top:30px;font-size:19px;line-height:1.9;max-width:640px">ندرك في سفير أهمية الاستخدام المسؤول للموارد في الصناعات الورقية، ونعمل على تحسين كفاءة استغلال الخامات في مختلف مراحل التجهيز والتصنيع.</p>
+    <div class="cols3"><div class="rv"><div class="n">01</div><h3>تخطيط القص</h3><p>نخطط المقاسات وعمليات القص لرفع كفاءة استغلال الخامات في مختلف مراحل التجهيز والتصنيع.</p></div><div class="rv"><div class="n">02</div><h3>تقليل الفاقد</h3><p>نقلل الفاقد التشغيلي ونستفيد من الحلول المتاحة لإعادة التدوير، بما يدعم كفاءة التكاليف.</p></div><div class="rv"><div class="n">03</div><h3>حلول أكثر استدامة</h3><p>نواصل البحث عن حلول تشغيلية تحقق التوازن بين المتطلبات الصناعية والجودة والكفاءة الاقتصادية.</p></div></div>
+  </div>
+</section>
+
+<section class="sec pack-sec" aria-labelledby="kh">
+  <div class="wrap pack-grid" data-pack>
+    <div class="pack-stage" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="pack-box">
+        <div class="pack" data-packbox>
+          <div class="lid"></div>
+          <div class="mid"><img src="assets/emblem-white.webp" alt="" data-packmark><b>علامتك<br>التجارية هنا</b><span>YOUR BRAND</span></div>
+          <div class="pfoot"><span>علبة فاخرة</span><span class="lat">MADE IN KSA</span></div>
         </div>
       </div>
-      <figure class="index-preview" aria-hidden="true">
-        <img src="assets/img/raw.webp" alt="" loading="lazy" data-for="raw" class="on"><img src="assets/img/converting.webp" alt="" loading="lazy" data-for="converting"><img src="assets/img/printing.webp" alt="" loading="lazy" data-for="printing"><img src="assets/img/postpress.webp" alt="" loading="lazy" data-for="postpress"><img src="assets/img/rigid.webp" alt="" loading="lazy" data-for="rigid"><img src="assets/img/paperboard.webp" alt="" loading="lazy" data-for="paperboard"><img src="assets/img/bags.webp" alt="" loading="lazy" data-for="bags"><img src="assets/img/cash.webp" alt="" loading="lazy" data-for="cash"><img src="assets/img/labels.webp" alt="" loading="lazy" data-for="labels">
-        <figcaption>استيراد وتوريد المواد الخام</figcaption>
-      </figure>
+    </div>
+    <div class="rv">
+      <div class="lbl"><span class="lat">٠٧</span><span class="ln2"></span>التغليف</div>
+      <h2 class="big" id="kh" style="font-size:66px">عبوتك… بهوية علامتك،<br><span class="lt">بجودة سفير.</span></h2>
+      <p style="margin-top:26px;font-size:18px;line-height:1.9;max-width:520px;color:var(--ink2)">نصنع العلب الفاخرة والعلب الكرتونية والأكياس الورقية داخل المصنع، وفق المقاس والخامة والتصميم، لتكون العبوة جزءاً من تجربة العميل وهوية العلامة التجارية. جرّب لون عبوتك:</p>
+      <div class="swatches" role="group" aria-label="التغليف"><button class="sw" type="button" style="background:#1C6F3D" data-bg="#1C6F3D" data-fg="#FFFFFF" aria-label="أخضر سفير" aria-pressed="true"></button><button class="sw" type="button" style="background:#103D29" data-bg="#103D29" data-fg="#FFFFFF" aria-label="أخضر داكن" aria-pressed="false"></button><button class="sw" type="button" style="background:#FFFFFF" data-bg="#FFFFFF" data-fg="#103D29" aria-label="أبيض" aria-pressed="false"></button><button class="sw" type="button" style="background:#8A8C8E" data-bg="#8A8C8E" data-fg="#FFFFFF" aria-label="رمادي سفير" aria-pressed="false"></button></div>
+      <div class="facts"><div><small>خط الإنتاج</small><b>آلي متكامل للعلب الفاخرة</b></div><div><small>الطي واللصق</small><b>حتى ٨ نقاط لصق</b></div></div>
+      <a class="btn btn-g" href="contact.html" data-quote data-subject="التغليف" style="margin-top:36px">اطلب عرض سعر لعبوتك</a>
     </div>
   </div>
 </section>
 
-<section class="section advantages" aria-labelledby="ah">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="ah">لماذا سفير؟</h2></div>
-    <ul class="adv-grid"><li><h3>خبرة ممتدة منذ 1975</h3><p>إرث صناعي طويل يمنحنا فهماً عميقاً لمتطلبات سوق الورق والطباعة والتغليف.</p></li><li><h3>تكامل مراحل العمل</h3><p>من استيراد الخام وتجهيزه إلى الطباعة والتصنيع والتوريد.</p></li><li><h3>ثبات جودة الخامات</h3><p>الاهتمام بانتقاء المواد الخام والمحافظة على اتساق مواصفاتها.</p></li><li><h3>كفاءة التشغيل</h3><p>تخطيط عمليات الإنتاج والقص بما يسهم في تقليل الهدر وضبط التكاليف.</p></li><li><h3>تجهيزات صناعية متطورة</h3><p>معدات وخطوط إنتاج حديثة تخدم مختلف مراحل التصنيع.</p></li><li><h3>حلول حسب متطلبات العميل</h3><p>مرونة في المقاسات والخامات والتصاميم ومواصفات المنتج النهائي.</p></li><li><h3>التزام بالتنفيذ والتسليم</h3><p>متابعة الطلبات من التخطيط وحتى تجهيزها وتسليمها وفق المتطلبات المتفق عليها.</p></li><li><h3>تطور مستمر</h3><p>توجّه صناعي نحو رفع الكفاءة وتوسيع القدرات وتعزيز التنافسية.</p></li></ul>
+<section class="sec" style="padding-bottom:120px" aria-labelledby="sh2">
+  <div class="wrap rv" style="text-align:center">
+    <div class="lbl" style="justify-content:center" id="sh2"><span class="lat">٠٨</span><span class="ln2"></span>قطاعات نخدمها</div>
+    <p style="margin:24px auto 0;max-width:760px;font-size:18px;line-height:1.9;color:var(--ink2)">تمتد خدمات مصنع سفير إلى مجموعة واسعة من القطاعات الصناعية والتجارية التي تعتمد على المواد الخام الورقية أو المنتجات المصنّعة في أعمالها اليومية. ونخدم العملاء في مختلف مناطق المملكة العربية السعودية، إلى جانب تلبية طلبات التصدير للأسواق الخارجية.</p>
+    <ul class="chips"><li>المطابع التجارية والصناعية</li><li>مصانع التغليف والمنتجات الورقية</li><li>شركات الأغذية والمشروبات</li><li>المقاهي والمطاعم</li><li>قطاع التجزئة والمتاجر</li><li>العلامات التجارية ومنتجات الهدايا</li><li>الشركات والمؤسسات</li><li>الجهات الحكومية</li><li>المستودعات وقطاعات التوزيع</li></ul>
   </div>
 </section>
 
-<section class="section industries" aria-labelledby="ih">
+<section style="padding:0 0 140px" aria-labelledby="fh">
   <div class="wrap">
-    <figure><img src="assets/img/industries.webp" alt="" loading="lazy" width="1400" height="377"></figure>
-    <div>
-      <h2 id="ih">القطاعات التي نخدمها</h2>
-      <p>تمتد خدمات مصنع سفير إلى مجموعة واسعة من القطاعات الصناعية والتجارية التي تعتمد على المواد الخام الورقية أو المنتجات المصنّعة في أعمالها اليومية. ونخدم العملاء في مختلف مناطق المملكة العربية السعودية، إلى جانب تلبية طلبات التصدير للأسواق الخارجية.</p>
-      <ul class="tags"><li>المطابع التجارية والصناعية</li><li>مصانع التغليف والمنتجات الورقية</li><li>شركات الأغذية والمشروبات</li><li>المقاهي والمطاعم</li><li>قطاع التجزئة والمتاجر</li><li>العلامات التجارية ومنتجات الهدايا</li><li>الشركات والمؤسسات</li><li>الجهات الحكومية</li><li>المستودعات وقطاعات التوزيع</li></ul>
-    </div>
-  </div>
-</section>
-
-<section class="closing" aria-label="سفير | خبرة راسخة، صناعة متجددة">
-  <div class="wrap">
-    <div>
-      <blockquote>في كل خامة نختارها، وكل منتج نصنعه، وكل طلب ننجزه، نضع خبرتنا الصناعية في خدمة جودة تدوم وشراكات تنمو.</blockquote>
-      <p class="tag">سفير | خبرة راسخة، صناعة متجددة</p>
-      <div class="ctas">
-        <a class="btn btn-light" href="contact.html" data-quote>اطلب عرض سعر</a>
-        <a class="btn btn-ghost-light" href="solutions.html">اكتشف حلولنا</a>
+    <div class="final rv">
+      <img class="spin" src="assets/emblem-white.webp" alt="">
+      <div style="position:relative;max-width:780px">
+        <h2 id="fh">لنبدأ<br>الشراكة.</h2>
+        <p>في كل خامة نختارها، وكل منتج نصنعه، وكل طلب ننجزه، نضع خبرتنا الصناعية في خدمة جودة تدوم وشراكات تنمو.</p>
+        <div class="ctas"><a class="btn btn-w" href="contact.html" data-quote>اطلب عرض سعر</a><a class="btn btn-ow" href="#" data-wa target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg>واتساب</a></div>
       </div>
     </div>
-    <img class="mark" src="assets/emblem-white.webp" alt="" loading="lazy">
   </div>
 </section>
 
 </main>
 
-<footer class="site-foot">
+<footer class="foot">
+  <svg class="edge" aria-hidden="true" viewBox="0 0 1440 40" preserveAspectRatio="none"><path fill="#103D29" d="M0 40V22l36 6 30-12 44 10 40-14 32 9 46-8 28 12 50-14 36 8 44-6 30 12 52-16 38 10 40-4 34 12 48-14 30 6 42-10 36 14 46-8 32 6 40-12 34 10 50-10 28 8 44-14 38 12 40-6 36 10 30-12 44 8 50-6 32 10 38-14 42 12 36-8L1440 22V40z"/></svg>
   <div class="wrap">
     <div class="foot-grid">
       <div>
         <img src="assets/logo-white.webp" alt="مصنع سفير للمنتجات الورقية" width="900" height="319" loading="lazy">
-        <p class="foot-tag">سفير | خبرة راسخة، صناعة متجددة</p>
+        <p style="margin-top:22px;max-width:340px">سفير | خبرة راسخة، صناعة متجددة</p>
       </div>
       <div>
         <h2>الموقع</h2>
@@ -212,27 +286,28 @@
       <div>
         <h2>مصنع سفير للمنتجات الورقية</h2>
         <p>المدينة الصناعية الثانية، حي الدوح، الرياض، المملكة العربية السعودية<br>الرمز البريدي 14331 · رقم المبنى 3972 · الرقم الفرعي 7422<br>السجل التجاري 1010027574</p>
-        <p style="margin-top:10px"><span class="ph">واتساب المبيعات: [سيُضاف الرقم]</span><br><span class="ph">البريد الإلكتروني: [سيُضاف البريد]</span></p>
+        <p class="ph" style="margin-top:10px">واتساب المبيعات: [سيُضاف الرقم]<br>البريد الإلكتروني: [سيُضاف البريد]</p>
       </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 مصنع سفير للمنتجات الورقية</span><span>سفير | خبرة راسخة، صناعة متجددة</span></div>
+    <div class="foot-bot"><span>© 2026 مصنع سفير للمنتجات الورقية</span><span>سفير | خبرة راسخة، صناعة متجددة</span></div>
   </div>
 </footer>
 
 <dialog class="qd" id="quoteDlg" aria-labelledby="qdT">
   <div class="qcard">
+    <img class="wmk" src="assets/emblem.webp" alt="">
     <button class="x" type="button" data-close aria-label="إغلاق"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <img class="em" src="assets/emblem.webp" alt="">
     <h2 id="qdT">اطلب عرض سعر</h2>
     <p>اختر طريقة التواصل الأنسب لك، ويردّ عليك فريق المبيعات خلال يوم عمل.</p>
     <div class="qopts">
-      <a class="qopt wa" id="qdWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span><b>واتساب</b><small>محادثة مباشرة مع فريق المبيعات</small></span></a>
-      <a class="qopt em2" id="qdMail" href="#"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span><b>البريد الإلكتروني</b><small>[سيُضاف البريد]</small></span></a>
+      <a class="qopt wa" id="qdWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span style="flex:1"><b>واتساب</b><small>محادثة مباشرة مع فريق المبيعات</small></span></a>
+      <a class="qopt em2" id="qdMail" href="#"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span style="flex:1"><b>البريد الإلكتروني</b><small>[سيُضاف البريد]</small></span></a>
     </div>
   </div>
 </dialog>
 
 <script type="application/json" id="i18n">{"head": "\u0637\u0644\u0628 \u0639\u0631\u0636 \u0633\u0639\u0631 \u062c\u062f\u064a\u062f \u0645\u0646 \u0645\u0648\u0642\u0639 \u0633\u0641\u064a\u0631", "msg": "\u0645\u0631\u062d\u0628\u0627\u064b \u0633\u0641\u064a\u0631\u060c \u0623\u0631\u063a\u0628 \u0641\u064a \u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u0639\u0631\u0636 \u0633\u0639\u0631.", "product": "\u0627\u0644\u0645\u0646\u062a\u062c\u0627\u062a", "sep": "\u060c ", "subject": "\u0637\u0644\u0628 \u0639\u0631\u0636 \u0633\u0639\u0631 \u2014 \u0645\u0648\u0642\u0639 \u0633\u0641\u064a\u0631"}</script>
-<script src="assets/site.js" defer></script>
+<script src="assets/v2.js" defer></script>
 </body>
 </html>

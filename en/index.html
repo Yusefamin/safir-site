@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" dir="ltr" class="no-js">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,6 @@
 <meta name="theme-color" content="#103D29">
 <meta property="og:title" content="Safir — Integrated Paper Solutions">
 <meta property="og:description" content="Safir Paper Products Factory, Riyadh, since 1975: paper raw material supply, offset printing, rigid and paperboard boxes, paper bags, cash register and label rolls.">
-<meta property="og:image" content="https://yusefamin.github.io/safir-site/assets/img/hero.webp">
 <meta property="og:locale" content="en_US">
 <link rel="canonical" href="https://yusefamin.github.io/safir-site/en/">
 <link rel="alternate" hreflang="ar" href="https://yusefamin.github.io/safir-site/">
@@ -17,13 +16,13 @@
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
-<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap">
+<link rel="stylesheet" href="../assets/v2.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="head">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="../assets/logo.webp" alt="Safir Paper Products Factory" width="900" height="319"></a>
     <nav class="nav" id="nav" aria-label="Menu">
@@ -33,9 +32,9 @@
       <a href="about.html#quality">Quality</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <div class="head-actions">
-      <a class="lang" href="../index.html" hreflang="ar" lang="ar" aria-label="التبديل إلى العربية">العربية</a>
-      <a class="btn btn-primary" href="contact.html" data-quote>Request a quote</a>
+    <div class="hact">
+      <a class="lang" href="../index.html" hreflang="ar" lang="ar" aria-label="التبديل إلى العربية">ع</a>
+      <a class="btn btn-g" href="contact.html" data-quote>Request a quote</a>
       <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -44,161 +43,236 @@
 <main id="main">
 
 <section class="hero" aria-labelledby="h1">
-  <div class="wrap">
+  <svg class="grain" aria-hidden="true"><filter id="g1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .06 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .12 0"/></filter><rect width="100%" height="100%" filter="url(#g1)"/></svg>
+  <div class="ghost" aria-hidden="true">SAFIR</div>
+  <div class="wrap hero-grid">
     <div>
-      <h1 id="h1"><span>Integrated</span><span class="l2">paper solutions</span></h1>
-      <ul class="services"><li>Raw material supply</li><li>Printing</li><li>Manufacturing</li><li>Distribution</li></ul>
-      <p class="lead">From raw paper to the finished product, we import, convert, print and manufacture under one roof in Riyadh’s Second Industrial City.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="solutions.html">Explore our solutions</a>
-        <a class="btn btn-quiet" href="contact.html" data-quote>Request a quote</a>
+      <h1 id="h1"><span class="h-in d1">Integrated</span><span class="h-in d2 lt">paper solutions</span></h1>
+      <p class="lead h-in d3">From raw paper to the finished product, we import, convert, print and manufacture under one roof in Riyadh’s Second Industrial City.</p>
+      <div class="ctas h-in d4">
+        <a class="btn btn-g" href="solutions.html">Explore our solutions <svg class="arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <a class="btn btn-o" href="contact.html" data-quote>Request a quote</a>
+      </div>
+      <div class="hstats h-in d5">
+        <div><b>1975</b><span>Established</span></div>
+        <div><b>5,411</b><span>m² factory area</span></div>
+        <div><b>100+</b><span>Employees</span></div>
+        <div><b>50</b><span>tonnes handled per month</span></div>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet">
-        <defs><clipPath id="leaf"><path d="M34 548 C82 300 292 96 572 38 L540 446 C356 440 176 480 34 548 Z"/></clipPath></defs>
-        <g clip-path="url(#leaf)"><image class="hero-photo" href="../assets/img/hero.webp" x="0" y="20" width="620" height="540" preserveAspectRatio="xMidYMid slice"/></g>
-        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M52 574 C214 496 388 470 560 470 L592 52"/>
-        <path class="sheet-line" pathLength="1" stroke="#8A8C8E" d="M78 594 C238 520 410 496 578 496 L612 70"/>
-        <path class="sheet-line" pathLength="1" stroke="#1C6F3D" d="M104 612 C262 544 432 522 596 522 L632 90"/>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<section class="ledger" aria-label="Our integrated capabilities">
-  <div class="wrap">
-    <dl>
-      <div><dt>Established</dt><dd data-count="1975">1975</dd></div>
-      <div><dt>m² factory area</dt><dd data-count="5411">5,411</dd></div>
-      <div><dt>Employees</dt><dd data-count="100">100+</dd></div>
-      <div><dt>tonnes handled per month</dt><dd data-count="50">50</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="section heritage" aria-labelledby="hh">
-  <div class="wrap">
-    <div>
-      <h2 id="hh">Industrial heritage spanning over five decades</h2>
-      <div class="prose"><p>Since its establishment in 1975, Safir Paper Products Factory has continued to develop its presence in the paper, printing and packaging industry, building on extensive industrial experience, integrated operational capabilities and a continuous commitment to development.</p><p>Over the decades, we have developed an industrial operation that combines raw material sourcing and converting, printing technologies and manufacturing to deliver paper and packaging solutions for manufacturers, businesses and brands across Saudi Arabia and international markets.</p><p>We believe that manufacturing excellence begins with carefully selected materials and is achieved through precision, consistency and quality.</p></div>
-    </div>
-    <figure>
-      <img src="../assets/img/printing.webp" alt="" loading="lazy" width="1150" height="512">
-      <div class="since"><small>Established</small><b>1975</b></div>
-    </figure>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="ph">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="ph">From raw materials to finished products</h2>
-      <p>At Safir, operations are integrated across the production process, from sourcing and converting paper raw materials to printing, forming, manufacturing, inspection and delivery preparation.</p>
-    </div>
-    <div class="process" data-process>
-      <figure class="process-frame">
-        <img src="../assets/img/raw.webp" alt="Paper sourcing" loading="lazy" class="on"><img src="../assets/img/converting.webp" alt="Converting &amp; cutting" loading="lazy"><img src="../assets/img/printing.webp" alt="Printing" loading="lazy"><img src="../assets/img/postpress.webp" alt="Forming &amp; manufacturing" loading="lazy"><img src="../assets/img/quality.webp" alt="Quality inspection" loading="lazy"><img src="../assets/img/quality-2.webp" alt="Storage &amp; distribution" loading="lazy">
-      </figure>
-      <div>
-        <ol class="steps"><span class="rail" aria-hidden="true"></span>
-          <li class="step on"><button type="button" aria-pressed="true"><span class="n">01</span><span class="t">Paper sourcing</span><span class="d">Selected paper grades in a range of sizes and thicknesses.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">02</span><span class="t">Converting &amp; cutting</span><span class="d">Rolls slit and cut to the dimensions each job needs.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">03</span><span class="t">Printing</span><span class="d">Four- and five-colour sheet-fed offset.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">04</span><span class="t">Forming &amp; manufacturing</span><span class="d">Die-cutting, forming, folding and gluing.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">05</span><span class="t">Quality inspection</span><span class="d">Materials checked, production supervised, products examined.</span></button></li>
-          <li class="step"><button type="button" aria-pressed="false"><span class="n">06</span><span class="t">Storage &amp; distribution</span><span class="d">Raw material and finished goods warehouses, plus delivery.</span></button></li>
-          
-        </ol>
-        <p class="process-note">This integration provides flexibility in meeting different technical requirements while supporting quality consistency, cost control and efficient order execution.</p>
+    <div class="heroart" aria-hidden="true">
+      <div class="sheet-a sA"></div>
+      <div class="sheet-b sB"></div>
+      <div class="sheet-c sC"></div>
+      <img class="hero-mark floatS" src="../assets/emblem.webp" alt="">
+      <div class="roundel">
+        <svg class="spin" viewBox="0 0 200 200" width="180" height="180">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <circle cx="100" cy="100" r="98" fill="#103D29"/>
+          <text fill="#C9DACF" font-size="17" font-family="Tajawal, sans-serif" font-weight="700" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="25%">صُنع في السعودية</textPath></text>
+          <text fill="#C9DACF" font-size="12.5" font-family="Montserrat, sans-serif" font-weight="600" letter-spacing="1.6" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="75%">MADE IN SAUDI ARABIA</textPath></text>
+          <text fill="#9FD3B2" font-size="14" direction="ltr" text-anchor="middle"><textPath href="#circ" startOffset="50%">✦</textPath></text>
+          <text fill="#9FD3B2" font-size="14" direction="ltr"><textPath href="#circ" startOffset="0.4%">✦</textPath></text>
+        </svg>
+        <div class="c"><img src="../assets/emblem-white.webp" alt=""></div>
       </div>
+      <div class="rollcard hide-m"><i></i><div><small>From the parent roll</small><b>to the finished product</b></div></div>
     </div>
   </div>
 </section>
 
-<section class="section white" aria-labelledby="sh">
+<section class="band" aria-label="Our solutions">
+  <div class="marq"><span>Paper raw materials</span><span class="st" aria-hidden="true">✦</span><span>Precision paper converting</span><span class="st" aria-hidden="true">✦</span><span>Offset printing</span><span class="st" aria-hidden="true">✦</span><span>Post-press operations</span><span class="st" aria-hidden="true">✦</span><span>Premium rigid boxes</span><span class="st" aria-hidden="true">✦</span><span>Paperboard packaging</span><span class="st" aria-hidden="true">✦</span><span>Paper &amp; fabric bags</span><span class="st" aria-hidden="true">✦</span><span>Cash register rolls</span><span class="st" aria-hidden="true">✦</span><span>Self-adhesive label rolls</span><span class="st" aria-hidden="true">✦</span><span>Paper raw materials</span><span class="st" aria-hidden="true">✦</span><span>Precision paper converting</span><span class="st" aria-hidden="true">✦</span><span>Offset printing</span><span class="st" aria-hidden="true">✦</span><span>Post-press operations</span><span class="st" aria-hidden="true">✦</span><span>Premium rigid boxes</span><span class="st" aria-hidden="true">✦</span><span>Paperboard packaging</span><span class="st" aria-hidden="true">✦</span><span>Paper &amp; fabric bags</span><span class="st" aria-hidden="true">✦</span><span>Cash register rolls</span><span class="st" aria-hidden="true">✦</span><span>Self-adhesive label rolls</span><span class="st" aria-hidden="true">✦</span></div>
+</section>
+
+<section class="mani-wrap" aria-labelledby="mh">
+  <div class="lbl" id="mh"><span class="lat">01</span><span class="ln2"></span>Safir Factory</div>
+  <p class="mani"><span class="w">Since</span> <span class="w hl">1975,</span> <span class="w">Safir</span> <span class="w">has</span> <span class="w">grown</span> <span class="w">its</span> <span class="w">presence</span> <span class="w">in</span> <span class="w">paper,</span> <span class="w">printing</span> <span class="w">and</span> <span class="w">packaging</span> <span class="w">on</span> <span class="w">extensive</span> <span class="w">industrial</span> <span class="w">experience.</span> <span class="w">We</span> <span class="w">believe</span> <span class="w">manufacturing</span> <span class="w">excellence</span> <span class="w">begins</span> <span class="w">with</span> <span class="w">carefully</span> <span class="w">selected</span> <span class="w">materials</span> <span class="w">and</span> <span class="w">is</span> <span class="w">achieved</span> <span class="w">through</span> <span class="w">precision,</span> <span class="w">consistency</span> <span class="w">and</span> <span class="w">quality.</span> </p>
+</section>
+
+<section class="sec range" aria-labelledby="rh">
   <div class="wrap">
-    <div class="sec-head">
-      <h2 id="sh">Our solutions</h2>
-      <p>Nine capabilities that cover the whole chain, from raw sheet to finished pack. <a href="solutions.html">See every solution in detail</a></p>
+    <div class="range-head">
+      <div class="rv">
+        <div class="lbl"><span class="lat">02</span><span class="ln2"></span>The Safir range</div>
+        <h2 class="big" id="rh">Nine solutions<br><span class="lt">from raw sheet to finished pack.</span></h2>
+      </div>
+      <a class="btn btn-o rv" href="solutions.html">All solutions</a>
     </div>
-    <div class="index" data-index>
-      <div class="index-groups">
-        <div class="index-group">
-          <h3>Raw materials &amp; converting</h3>
-          <ul>
-            <li><a href="solutions.html#raw-materials" data-img="raw"><b>Paper raw materials</b><span>Invercote and Nimpo board, cash roll and sticker roll materials.</span><i><img src="../assets/img/raw.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#converting" data-img="converting"><b>Precision paper converting</b><span>Rolls cut and converted to the dimensions you need.</span><i><img src="../assets/img/converting.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>Printing &amp; finishing</h3>
-          <ul>
-            <li><a href="solutions.html#offset-printing" data-img="printing"><b>Offset printing</b><span>Four- and five-colour presses, with varnish for food packaging.</span><i><img src="../assets/img/printing.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#post-press" data-img="postpress"><b>Post-press operations</b><span>Die-cutting, embossing, and folding and gluing up to eight points.</span><i><img src="../assets/img/postpress.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>Packaging</h3>
-          <ul>
-            <li><a href="solutions.html#rigid-boxes" data-img="rigid"><b>Premium rigid boxes</b><span>A fully automatic production line for rigid boxes.</span><i><img src="../assets/img/rigid.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#paperboard" data-img="paperboard"><b>Paperboard packaging</b><span>Folding cartons and paper-laminated boxes to your design.</span><i><img src="../assets/img/paperboard.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#bags" data-img="bags"><b>Paper &amp; fabric bags</b><span>Paper, fabric and combined-material bags for retail and brands.</span><i><img src="../assets/img/bags.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
-        </div><div class="index-group">
-          <h3>Rolls</h3>
-          <ul>
-            <li><a href="solutions.html#cash-rolls" data-img="cash"><b>Cash register rolls</b><span>Point-of-sale rolls in a range of sizes.</span><i><img src="../assets/img/cash.webp" alt="" loading="lazy"></i></a></li>
-            <li><a href="solutions.html#label-rolls" data-img="labels"><b>Self-adhesive label rolls</b><span>Labels for pricing, barcodes and packaging.</span><i><img src="../assets/img/labels.webp" alt="" loading="lazy"></i></a></li>
-          </ul>
+    <div class="cards">
+      <a class="card c-t rv" href="solutions.html#raw-materials">
+        <div class="top"><span class="no">01</span><span class="tag">Raw materials &amp; converting</span></div>
+        <div class="ph"><img src="../assets/img/raw.webp" alt="" loading="lazy"></div>
+        <div><h3>Paper raw materials</h3><p>Invercote and Nimpo board, cash roll and sticker roll materials.</p></div>
+      </a><a class="card c-d rv" href="solutions.html#converting">
+        <div class="top"><span class="no">02</span><span class="tag">Raw materials &amp; converting</span></div>
+        <div class="ph"><img src="../assets/img/converting.webp" alt="" loading="lazy"></div>
+        <div><h3>Precision paper converting</h3><p>Rolls cut and converted to the dimensions you need.</p></div>
+      </a><a class="card c-g rv" href="solutions.html#offset-printing">
+        <div class="top"><span class="no">03</span><span class="tag">Printing &amp; finishing</span></div>
+        <div class="ph"><img src="../assets/img/printing.webp" alt="" loading="lazy"></div>
+        <div><h3>Offset printing</h3><p>Four- and five-colour presses, with varnish for food packaging.</p></div>
+      </a><a class="card c-w rv" href="solutions.html#post-press">
+        <div class="top"><span class="no">04</span><span class="tag">Printing &amp; finishing</span></div>
+        <div class="ph"><img src="../assets/img/postpress.webp" alt="" loading="lazy"></div>
+        <div><h3>Post-press operations</h3><p>Die-cutting, embossing, and folding and gluing up to eight points.</p></div>
+      </a><a class="card c-y rv" href="solutions.html#rigid-boxes">
+        <div class="top"><span class="no">05</span><span class="tag">Packaging</span></div>
+        <div class="ph"><img src="../assets/img/rigid.webp" alt="" loading="lazy"></div>
+        <div><h3>Premium rigid boxes</h3><p>A fully automatic production line for rigid boxes.</p></div>
+      </a><a class="card c-d rv" href="solutions.html#paperboard">
+        <div class="top"><span class="no">06</span><span class="tag">Packaging</span></div>
+        <div class="ph"><img src="../assets/img/paperboard.webp" alt="" loading="lazy"></div>
+        <div><h3>Paperboard packaging</h3><p>Folding cartons and paper-laminated boxes to your design.</p></div>
+      </a><a class="card c-g rv" href="solutions.html#bags">
+        <div class="top"><span class="no">07</span><span class="tag">Packaging</span></div>
+        <div class="ph"><img src="../assets/img/bags.webp" alt="" loading="lazy"></div>
+        <div><h3>Paper &amp; fabric bags</h3><p>Paper, fabric and combined-material bags for retail and brands.</p></div>
+      </a><a class="card c-t rv" href="solutions.html#cash-rolls">
+        <div class="top"><span class="no">08</span><span class="tag">Rolls</span></div>
+        <div class="ph"><img src="../assets/img/cash.webp" alt="" loading="lazy"></div>
+        <div><h3>Cash register rolls</h3><p>Point-of-sale rolls in a range of sizes.</p></div>
+      </a><a class="card c-w rv" href="solutions.html#label-rolls">
+        <div class="top"><span class="no">09</span><span class="tag">Rolls</span></div>
+        <div class="ph"><img src="../assets/img/labels.webp" alt="" loading="lazy"></div>
+        <div><h3>Self-adhesive label rolls</h3><p>Labels for pricing, barcodes and packaging.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="ph2">
+  <div class="wrap picker" data-picker>
+    <div class="rv">
+      <div class="lbl"><span class="lat">03</span><span class="ln2"></span>Offset printing</div>
+      <h2 class="big" id="ph2" style="font-size:64px">How many colours<br><span class="lt">does your design need?</span></h2>
+      <p style="margin-top:26px;font-size:18px;line-height:1.9;max-width:500px;color:var(--ink2)">We run modern sheet-fed offset presses in four and five colours, focused on colour accuracy and fine detail. Pick one to see it.</p>
+      <div class="opts" role="group" aria-label="Offset printing"><button class="opt" type="button" aria-pressed="false" data-i="0" data-title="Four-colour printing" data-desc="Four-colour offset, focused on colour accuracy, fine detail and consistency between design and finished product." data-num="4">4 colours</button><button class="opt" type="button" aria-pressed="true" data-i="1" data-title="Five-colour printing" data-desc="Five-colour presses that handle a wider range of printing requirements while keeping output quality consistent." data-num="5">5 colours</button><button class="opt" type="button" aria-pressed="false" data-i="2" data-title="Varnish coating" data-desc="Dedicated coating units for varnishes used in food packaging applications." data-num="+">+ Varnish</button></div>
+      <div class="pinfo" aria-live="polite"><b data-ptitle>Five-colour printing</b><span data-pdesc>Five-colour presses that handle a wider range of printing requirements while keeping output quality consistent.</span></div>
+    </div>
+    <div class="pstage" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="psheet" data-sheet="0" style="background:#202A25"></div><div class="psheet" data-sheet="1" style="background:#00A7E1"></div><div class="psheet" data-sheet="2" style="background:#E6007E"></div><div class="psheet" data-sheet="3" style="background:#FFE100"></div><div class="psheet" data-sheet="4" style="background:#1C6F3D"></div><div class="psheet" data-sheet="5" style="background:rgba(255,255,255,.55)"></div>
+      <div class="pnum" data-pnum>5</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec journey" aria-labelledby="jh">
+  <svg class="grain" aria-hidden="true" style="opacity:.6"><filter id="g2"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .06 0 0 0 0 .24 0 0 0 0 .16 0 0 0 .14 0"/></filter><rect width="100%" height="100%" filter="url(#g2)"/></svg>
+  <div class="wrap" style="position:relative">
+    <div class="rv" style="text-align:center">
+      <div class="lbl" style="justify-content:center"><span class="lat">04</span><span class="ln2"></span>The journey of a sheet</div>
+      <h2 class="big" id="jh">From raw material <span class="lt">to finished product.</span></h2>
+      <p style="margin:22px auto 0;max-width:760px;font-size:18px;line-height:1.9;color:var(--ink2)">At Safir, operations are integrated across the production process, from sourcing and converting paper raw materials to printing, forming, manufacturing, inspection and delivery preparation.</p>
+    </div>
+    <div class="jtrack">
+      <div class="jline hide-m"></div><div class="jfill gl hide-m"></div>
+      <div class="jdotrow hide-m"><div class="dot"></div></div>
+      <ol class="jsteps">
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 4 0 1016 0 8 4 0 10-16 0z"/><path d="M4 12v4c0 2.2 3.6 4 8 4s8-1.8 8-4v-4"/><ellipse cx="12" cy="12" rx="2.5" ry="1.2"/></svg></div><div class="n">01</div><h3>Paper sourcing</h3><p>Selected paper grades in a range of sizes and thicknesses.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div><div class="n">02</div><h3>Converting &amp; cutting</h3><p>Rolls slit and cut to the dimensions each job needs.</p></li>
+        <li class="rv"><div class="jico on"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#9FD3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/></svg></div><div class="n">03</div><h3>Printing</h3><p>Four- and five-colour sheet-fed offset.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5-9 5-9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><div class="n">04</div><h3>Forming &amp; manufacturing</h3><p>Die-cutting, forming, folding and gluing.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><div class="n">05</div><h3>Quality inspection</h3><p>Materials checked, production supervised, products examined.</p></li>
+        <li class="rv"><div class="jico"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2zM14 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><div class="n">06</div><h3>Storage &amp; distribution</h3><p>Raw material and finished goods warehouses, plus delivery.</p></li>
+        
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="wh">
+  <div class="wrap">
+    <div class="two" style="display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:end">
+      <div class="rv">
+        <div class="lbl"><span class="lat">05</span><span class="ln2"></span>Why Safir</div>
+        <h2 class="big" id="wh" style="font-size:64px">A partner you can trust,<br><span class="lt">layer after layer.</span></h2>
+      </div>
+      <p class="rv" style="font-size:18px;line-height:1.9;max-width:560px;color:var(--ink2)">We serve printing presses, packaging manufacturers, businesses, government entities and brands with products and services that combine technical quality, operational flexibility and responsiveness to customer requirements.</p>
+    </div>
+    
+    <div class="bento">
+      <div class="tile t-d span2 rv"><img class="wm" src="../assets/emblem-white.webp" alt=""><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9FD3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg><div><h3 style="font-size:30px">Experience since 1975</h3><p style="max-width:400px">Decades of industrial experience and understanding of paper, printing and packaging requirements.</p></div></div>
+      <div class="tile t-w rv"><div class="num">5,411</div><div><h3>m² factory area</h3><p>Second Industrial City, Al-Duh, Riyadh, Saudi Arabia</p></div></div>
+      <div class="tile t-g rv"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><div><h3>Integrated operations</h3><p>From raw material sourcing and converting to printing, manufacturing and delivery.</p></div></div>
+      <div class="tile t-y rv"><div class="num">50</div><div><h3>tonnes handled per month</h3></div></div>
+      <div class="tile t-t rv"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#103D29" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg><div><h3>Modern industrial equipment</h3><p>Equipment and lines that support every stage of manufacturing.</p></div></div>
+      <div class="tile t-dash span2 rv"><div><h3>Customised solutions</h3><p style="margin-top:10px;color:var(--ink2);max-width:380px">Flexibility in dimensions, materials, designs and specifications.</p></div><a class="btn btn-g" href="contact.html" data-quote>Request a quote</a></div>
+      <div class="tile t-w rv"><div class="num">100+</div><div><h3>Employees</h3></div></div>
+      <div class="tile t-t rv"><h3>Consistent material quality</h3><p>Carefully selected materials with a focus on consistent specifications.</p></div>
+      <div class="tile t-g rv"><h3>Operational efficiency</h3><p>Production and cutting planned to reduce waste and improve cost efficiency.</p></div>
+      <div class="tile t-d rv"><h3>Execution and delivery</h3><p>Orders managed from planning to delivery, to the agreed requirements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec on-deep" aria-labelledby="gh">
+  <div class="leaf" style="top:70%;inset-inline-end:12%;width:40px;height:40px;background:#1C6F3D"></div>
+  <div class="leaf" style="top:85%;inset-inline-end:44%;width:26px;height:26px;background:#8A8C8E;animation-duration:18s"></div>
+  <div class="leaf" style="top:60%;inset-inline-start:16%;width:34px;height:34px;background:#9FD3B2;opacity:.3;animation-duration:22s"></div>
+  <img src="../assets/emblem-white.webp" alt="" style="position:absolute;inset-inline-start:-120px;top:50%;margin-top:-300px;width:560px;opacity:.08">
+  <div class="wrap" style="position:relative">
+    <div class="lbl rv"><span class="lat">06</span><span class="ln2"></span>Resource efficiency</div>
+    <h2 class="big pl" id="gh" style="font-size:96px;color:#fff;max-width:900px">Greater efficiency.<br><span class="lt" style="color:var(--mint)">Less waste.</span></h2>
+    <p class="rv" style="margin-top:30px;font-size:19px;line-height:1.9;max-width:640px">At Safir, we recognise the importance of responsible resource use in the paper industry and continuously seek to improve material utilisation across converting and manufacturing.</p>
+    <div class="cols3"><div class="rv"><div class="n">01</div><h3>Cutting optimisation</h3><p>Sizes and cuts are planned to improve material utilisation across converting and manufacturing.</p></div><div class="rv"><div class="n">02</div><h3>Less waste</h3><p>We reduce operational waste and use available recycling practices to support cost efficiency.</p></div><div class="rv"><div class="n">03</div><h3>More sustainable operations</h3><p>We keep exploring operating solutions that balance industrial requirements, quality and economic efficiency.</p></div></div>
+  </div>
+</section>
+
+<section class="sec pack-sec" aria-labelledby="kh">
+  <div class="wrap pack-grid" data-pack>
+    <div class="pack-stage" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="pack-box">
+        <div class="pack" data-packbox>
+          <div class="lid"></div>
+          <div class="mid"><img src="../assets/emblem-white.webp" alt="" data-packmark><b>Your<br>brand here</b><span>YOUR BRAND</span></div>
+          <div class="pfoot"><span>Rigid box</span><span class="lat">MADE IN KSA</span></div>
         </div>
       </div>
-      <figure class="index-preview" aria-hidden="true">
-        <img src="../assets/img/raw.webp" alt="" loading="lazy" data-for="raw" class="on"><img src="../assets/img/converting.webp" alt="" loading="lazy" data-for="converting"><img src="../assets/img/printing.webp" alt="" loading="lazy" data-for="printing"><img src="../assets/img/postpress.webp" alt="" loading="lazy" data-for="postpress"><img src="../assets/img/rigid.webp" alt="" loading="lazy" data-for="rigid"><img src="../assets/img/paperboard.webp" alt="" loading="lazy" data-for="paperboard"><img src="../assets/img/bags.webp" alt="" loading="lazy" data-for="bags"><img src="../assets/img/cash.webp" alt="" loading="lazy" data-for="cash"><img src="../assets/img/labels.webp" alt="" loading="lazy" data-for="labels">
-        <figcaption>Paper raw materials</figcaption>
-      </figure>
+    </div>
+    <div class="rv">
+      <div class="lbl"><span class="lat">07</span><span class="ln2"></span>Packaging</div>
+      <h2 class="big" id="kh" style="font-size:66px">Your pack, your brand,<br><span class="lt">Safir quality.</span></h2>
+      <p style="margin-top:26px;font-size:18px;line-height:1.9;max-width:520px;color:var(--ink2)">We make rigid boxes, paperboard packaging and paper bags in-house, to your size, material and design, so the pack becomes part of your customer’s experience. Try a pack colour:</p>
+      <div class="swatches" role="group" aria-label="Packaging"><button class="sw" type="button" style="background:#1C6F3D" data-bg="#1C6F3D" data-fg="#FFFFFF" aria-label="Safir green" aria-pressed="true"></button><button class="sw" type="button" style="background:#103D29" data-bg="#103D29" data-fg="#FFFFFF" aria-label="Deep green" aria-pressed="false"></button><button class="sw" type="button" style="background:#FFFFFF" data-bg="#FFFFFF" data-fg="#103D29" aria-label="White" aria-pressed="false"></button><button class="sw" type="button" style="background:#8A8C8E" data-bg="#8A8C8E" data-fg="#FFFFFF" aria-label="Safir gray" aria-pressed="false"></button></div>
+      <div class="facts"><div><small>Production line</small><b>Fully automatic rigid box line</b></div><div><small>Folding &amp; gluing</small><b>Up to 8 gluing points</b></div></div>
+      <a class="btn btn-g" href="contact.html" data-quote data-subject="Packaging" style="margin-top:36px">Quote your packaging</a>
     </div>
   </div>
 </section>
 
-<section class="section advantages" aria-labelledby="ah">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="ah">Why Safir</h2></div>
-    <ul class="adv-grid"><li><h3>Experience since 1975</h3><p>Decades of industrial experience and understanding of paper, printing and packaging requirements.</p></li><li><h3>Integrated operations</h3><p>From raw material sourcing and converting to printing, manufacturing and delivery.</p></li><li><h3>Consistent material quality</h3><p>Carefully selected materials with a focus on consistent specifications.</p></li><li><h3>Operational efficiency</h3><p>Production and cutting planned to reduce waste and improve cost efficiency.</p></li><li><h3>Modern industrial equipment</h3><p>Equipment and lines that support every stage of manufacturing.</p></li><li><h3>Customised solutions</h3><p>Flexibility in dimensions, materials, designs and specifications.</p></li><li><h3>Execution and delivery</h3><p>Orders managed from planning to delivery, to the agreed requirements.</p></li><li><h3>Continuous development</h3><p>A steady drive toward efficiency, capability and competitiveness.</p></li></ul>
+<section class="sec" style="padding-bottom:120px" aria-labelledby="sh2">
+  <div class="wrap rv" style="text-align:center">
+    <div class="lbl" style="justify-content:center" id="sh2"><span class="lat">08</span><span class="ln2"></span>Sectors we serve</div>
+    <p style="margin:24px auto 0;max-width:760px;font-size:18px;line-height:1.9;color:var(--ink2)">Safir serves a wide range of industrial and commercial sectors that depend on paper raw materials and manufactured products. We serve customers across Saudi Arabia and fulfil export orders for international markets.</p>
+    <ul class="chips"><li>Commercial &amp; industrial printing</li><li>Packaging &amp; paper product manufacturers</li><li>Food &amp; beverage companies</li><li>Cafés &amp; restaurants</li><li>Retail businesses</li><li>Consumer brands &amp; gifts</li><li>Corporate organisations</li><li>Government entities</li><li>Warehousing &amp; distribution</li></ul>
   </div>
 </section>
 
-<section class="section industries" aria-labelledby="ih">
+<section style="padding:0 0 140px" aria-labelledby="fh">
   <div class="wrap">
-    <figure><img src="../assets/img/industries.webp" alt="" loading="lazy" width="1400" height="377"></figure>
-    <div>
-      <h2 id="ih">Industries we serve</h2>
-      <p>Safir serves a wide range of industrial and commercial sectors that depend on paper raw materials and manufactured products. We serve customers across Saudi Arabia and fulfil export orders for international markets.</p>
-      <ul class="tags"><li>Commercial &amp; industrial printing</li><li>Packaging &amp; paper product manufacturers</li><li>Food &amp; beverage companies</li><li>Cafés &amp; restaurants</li><li>Retail businesses</li><li>Consumer brands &amp; gifts</li><li>Corporate organisations</li><li>Government entities</li><li>Warehousing &amp; distribution</li></ul>
-    </div>
-  </div>
-</section>
-
-<section class="closing" aria-label="Safir | Established expertise. Evolving manufacturing.">
-  <div class="wrap">
-    <div>
-      <blockquote>In every material we select, every product we manufacture and every order we fulfil, we put our industrial experience to work, supporting lasting quality and growing partnerships.</blockquote>
-      <p class="tag">Safir | Established expertise. Evolving manufacturing.</p>
-      <div class="ctas">
-        <a class="btn btn-light" href="contact.html" data-quote>Request a quote</a>
-        <a class="btn btn-ghost-light" href="solutions.html">Explore our solutions</a>
+    <div class="final rv">
+      <img class="spin" src="../assets/emblem-white.webp" alt="">
+      <div style="position:relative;max-width:780px">
+        <h2 id="fh">Let’s build<br>a partnership.</h2>
+        <p>In every material we select, every product we manufacture and every order we fulfil, we put our industrial experience to work, supporting lasting quality and growing partnerships.</p>
+        <div class="ctas"><a class="btn btn-w" href="contact.html" data-quote>Request a quote</a><a class="btn btn-ow" href="#" data-wa target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg>WhatsApp</a></div>
       </div>
     </div>
-    <img class="mark" src="../assets/emblem-white.webp" alt="" loading="lazy">
   </div>
 </section>
 
 </main>
 
-<footer class="site-foot">
+<footer class="foot">
+  <svg class="edge" aria-hidden="true" viewBox="0 0 1440 40" preserveAspectRatio="none"><path fill="#103D29" d="M0 40V22l36 6 30-12 44 10 40-14 32 9 46-8 28 12 50-14 36 8 44-6 30 12 52-16 38 10 40-4 34 12 48-14 30 6 42-10 36 14 46-8 32 6 40-12 34 10 50-10 28 8 44-14 38 12 40-6 36 10 30-12 44 8 50-6 32 10 38-14 42 12 36-8L1440 22V40z"/></svg>
   <div class="wrap">
     <div class="foot-grid">
       <div>
         <img src="../assets/logo-white.webp" alt="Safir Paper Products Factory" width="900" height="319" loading="lazy">
-        <p class="foot-tag">Safir | Established expertise. Evolving manufacturing.</p>
+        <p style="margin-top:22px;max-width:340px">Safir | Established expertise. Evolving manufacturing.</p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -212,27 +286,28 @@
       <div>
         <h2>Safir Paper Products Factory</h2>
         <p>Second Industrial City, Al-Duh, Riyadh, Saudi Arabia<br>Postal code 14331 · Building 3972 · Secondary 7422<br>Commercial registration 1010027574</p>
-        <p style="margin-top:10px"><span class="ph">Sales on WhatsApp: [Number to be added]</span><br><span class="ph">Email: [Email to be added]</span></p>
+        <p class="ph" style="margin-top:10px">Sales on WhatsApp: [Number to be added]<br>Email: [Email to be added]</p>
       </div>
     </div>
-    <div class="foot-bottom"><span>© 2026 Safir Paper Products Factory</span><span>Safir | Established expertise. Evolving manufacturing.</span></div>
+    <div class="foot-bot"><span>© 2026 Safir Paper Products Factory</span><span>Safir | Established expertise. Evolving manufacturing.</span></div>
   </div>
 </footer>
 
 <dialog class="qd" id="quoteDlg" aria-labelledby="qdT">
   <div class="qcard">
+    <img class="wmk" src="../assets/emblem.webp" alt="">
     <button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <img class="em" src="../assets/emblem.webp" alt="">
     <h2 id="qdT">Request a quote</h2>
     <p>Choose how you’d like to reach us. Our sales team replies within one working day.</p>
     <div class="qopts">
-      <a class="qopt wa" id="qdWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span><b>WhatsApp</b><small>Chat directly with our sales team</small></span></a>
-      <a class="qopt em2" id="qdMail" href="#"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span><b>Email</b><small>[Email to be added]</small></span></a>
+      <a class="qopt wa" id="qdWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span style="flex:1"><b>WhatsApp</b><small>Chat directly with our sales team</small></span></a>
+      <a class="qopt em2" id="qdMail" href="#"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span style="flex:1"><b>Email</b><small>[Email to be added]</small></span></a>
     </div>
   </div>
 </dialog>
 
 <script type="application/json" id="i18n">{"head": "New quote request from the Safir website", "msg": "Hello Safir, I would like to request a quote.", "product": "Products", "sep": ", ", "subject": "Quote request \u2014 Safir website"}</script>
-<script src="../assets/site.js" defer></script>
+<script src="../assets/v2.js" defer></script>
 </body>
 </html>

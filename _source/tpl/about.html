@@ -1,100 +1,92 @@
 {% extends "base.html" %}
 {% block main %}
-<section class="page-head">
-  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
+<section style="position:relative;padding:90px 0 120px;overflow:hidden">
+  <img class="zoom hide-m" src="{{ a }}emblem.webp" alt="" style="position:absolute;inset-inline-end:3%;top:70px;width:420px;filter:drop-shadow(0 40px 50px rgba(16,61,41,.25))">
+  <div class="wrap" style="position:relative">
+    <p class="crumbs h-in"><a href="{{ link('index') }}">{{ t.nav_home }}</a> <span style="margin:0 8px">/</span> <b>{{ t.nav_about }}</b></p>
+    <h1 class="h-in d1 abh" style="margin-top:30px;line-height:1.05;font-weight:800;max-width:780px">{{ t.ab_h1 }}<br><span class="lt" style="color:var(--green)">{{ t.ab_h2 }}</span></h1>
+    <p class="h-in d2" style="margin-top:30px;font-size:20px;line-height:1.9;max-width:600px;color:var(--ink2)">{{ t.about_p[0] }} {{ t.about_p[3] }}</p>
+  </div>
+</section>
+
+<section class="sec" style="background:#fff" aria-labelledby="vh">
   <div class="wrap">
-    <div>
-      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.nav_about }}</p>
-      <h1>{{ t.about_title }}</h1>
-      <p>{{ t.about_p[0] }}</p>
+    <div class="rv" style="text-align:center">
+      <div class="lbl" style="justify-content:center"><span class="lat">01</span><span class="ln2"></span>{{ t.vmv_label }}</div>
+      <h2 class="big" id="vh">{{ t.vmv_h1 }} <span class="lt">{{ t.vmv_h2 }}</span></h2>
+    </div>
+    <div class="vmv">
+      <article class="vcard fo1" style="background:var(--deep);color:#fff"><div class="bn" style="color:var(--mint)">01</div><div><h3>{{ t.vision_t }}</h3><p style="color:var(--on-deep)">{{ t.vision }}</p></div></article>
+      <article class="vcard fo2" style="background:var(--tint);color:var(--deep)"><div class="bn" style="color:var(--green)">02</div><div><h3>{{ t.mission_t }}</h3><p style="color:var(--ink2)">{{ t.mission }}</p></div></article>
+      <article class="vcard fo3" style="background:var(--green);color:#fff"><div class="bn" style="color:#CFE3D6">03</div><div><h3>{{ t.values_t }}</h3><ul>{% for v in t.value_items %}<li><b>{{ v[0] }}:</b> {{ v[1] }}</li>{% endfor %}</ul></div></article>
     </div>
   </div>
 </section>
 
-<section class="ledger" aria-label="{{ t.cap_title }}">
-  <div class="wrap">
-    <dl>
-      <div><dt>{{ t.stat_1_l }}</dt><dd data-count="1975">{{ t.stat_1_v }}</dd></div>
-      <div><dt>{{ t.stat_2_l }}</dt><dd data-count="5411">{{ t.stat_2_v }}</dd></div>
-      <div><dt>{{ t.stat_3_l }}</dt><dd data-count="100">{{ t.stat_3_v }}</dd></div>
-      <div><dt>{{ t.stat_4_l }}</dt><dd data-count="50">{{ t.stat_4_v }}</dd></div>
-    </dl>
+<section class="sec" aria-labelledby="th">
+  <div class="wrap two" style="display:grid;grid-template-columns:.8fr 1.2fr;gap:80px">
+    <div class="rv" style="position:sticky;top:140px;align-self:start">
+      <div class="lbl"><span class="lat">02</span><span class="ln2"></span>{{ t.tl_label }}</div>
+      <h2 class="big" id="th" style="font-size:64px">{{ t.tl_h1 }}<br><span class="lt">{{ t.tl_h2 }}</span></h2>
+      <img class="floatS" src="{{ a }}emblem.webp" alt="" style="width:200px;margin-top:40px">
+    </div>
+    <ol class="tl" style="margin:0">
+      <span class="rail" aria-hidden="true"></span><span class="railf ln" aria-hidden="true"></span>
+      {% for y in t.timeline %}<li class="rv"><div class="yr">{{ y[0] }}</div><h3>{{ y[1] }}</h3><p>{{ y[2] }}</p></li>{% endfor %}
+    </ol>
   </div>
 </section>
 
-<section class="section" aria-labelledby="wh">
-  <div class="wrap split">
-    <figure><img src="{{ img }}img/who.webp" alt="" loading="lazy" style="object-position:30% 50%"></figure>
-    <div>
-      <h2 id="wh">{{ t.about_do }}</h2>
-      <div class="prose">{% for p in t.about_p[1:] %}<p>{{ p }}</p>{% endfor %}</div>
+<section class="sec on-deep" aria-labelledby="fh2">
+  <div class="wrap">
+    <div class="rv" style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap">
+      <div><div class="lbl"><span class="lat">03</span><span class="ln2"></span>{{ t.fac_label }}</div>
+      <h2 class="big" id="fh2" style="color:#fff;font-size:68px">{{ t.fac_h1 }}<br><span class="lt" style="color:var(--mint)">{{ t.fac_h2 }}</span></h2></div>
+      <p style="font-size:17px;line-height:1.9;max-width:480px">{{ t.cap_p }}</p>
+    </div>
+    <div class="factory rv" aria-hidden="true">
+      <svg viewBox="0 0 1280 520" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+        <rect x="0" y="400" width="1280" height="120" fill="#155C32"/>
+        <g fill="#2C8A51"><rect x="90" y="220" width="220" height="180" rx="14"/><rect x="370" y="260" width="300" height="140" rx="14"/><rect x="730" y="200" width="200" height="200" rx="14"/><rect x="990" y="280" width="200" height="120" rx="14"/></g>
+        <circle cx="200" cy="300" r="70" fill="#E3ECE6"/><circle cx="200" cy="300" r="50" fill="#fff"/><circle cx="200" cy="300" r="14" fill="#103D29"/>
+        <rect x="400" y="300" width="240" height="20" rx="10" fill="#E3ECE6"/><rect x="400" y="340" width="240" height="20" rx="10" fill="#fff"/>
+        <rect x="760" y="230" width="140" height="140" rx="10" fill="#8A8C8E"/>
+        <g fill="#E3ECE6"><rect x="1010" y="300" width="50" height="40" rx="4"/><rect x="1070" y="300" width="50" height="40" rx="4"/><rect x="1130" y="300" width="40" height="40" rx="4"/><rect x="1040" y="250" width="60" height="44" rx="4"/></g>
+        <path d="M0 430 H1280" stroke="#9FD3B2" stroke-width="3" stroke-dasharray="14 12"/>
+      </svg>
+      {% set pos = [('top:220px','left:12%','top:160px','left:3%'),('top:200px','left:40%','top:140px','left:31%'),('top:150px','left:66%','top:90px','left:57%'),('top:220px','left:84%','top:160px','left:73%')] %}
+      {% for h in t.hotspots %}<div class="hs hot" style="{{ pos[loop.index0][0] }};{{ pos[loop.index0][1] }};animation-delay:{{ loop.index0 * 0.6 }}s"></div><div class="hl{{ ' hide-m' if loop.index0 in (2,3) }}" style="{{ pos[loop.index0][2] }};{{ pos[loop.index0][3] }}"><b>{{ h[0] }}</b><small>{{ h[1] }}</small></div>{% endfor %}
+    </div>
+    <div class="fstats">{% for s in t.fac_stats %}<div class="rv"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}</div>
+    <ul class="caplist">{% for c in t.cap_list %}<li>{{ c }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="sec" id="quality" aria-labelledby="qh">
+  <div class="wrap">
+    <div class="rv" style="text-align:center">
+      <div class="lbl" style="justify-content:center"><span class="lat">04</span><span class="ln2"></span>{{ t.q_label }}</div>
+      <h2 class="big" id="qh" style="font-size:64px">{{ t.q_h1 }} <span class="lt">{{ t.q_h2 }}</span></h2>
+      <p style="margin:22px auto 0;max-width:720px;font-size:18px;line-height:1.9;color:var(--ink2)">{{ t.quality_p[0] }}</p>
+    </div>
+    <div class="gates">{% for g in t.gates %}<article class="rv"><div class="n">{{ '%02d' % loop.index }}</div><h3>{{ g[0] }}</h3><p>{{ g[1] }}</p></article>{% endfor %}</div>
+    <p class="iso rv">{{ t.iso }}</p>
+  </div>
+</section>
+
+<section style="padding:0 0 140px" aria-labelledby="rh2">
+  <div class="wrap">
+    <div class="rv two" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:100px">
+      <div style="border-radius:28px;overflow:hidden;aspect-ratio:4/3"><img src="{{ a }}img/resources.webp" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div><div class="lbl"><span class="lat">05</span><span class="ln2"></span>{{ t.res_title }}</div>
+      <h2 class="big" id="rh2" style="font-size:56px">{{ t.green_h1 }}<br><span class="lt">{{ t.green_h2 }}</span></h2>
+      {% for p in t.res_p %}<p style="margin-top:16px;font-size:17px;line-height:1.85;color:var(--ink2)">{{ p }}</p>{% endfor %}</div>
+    </div>
+    <div class="quote rv">
+      <img src="{{ a }}emblem.webp" alt="">
+      <div><svg aria-hidden="true" width="54" height="54" viewBox="0 0 24 24" fill="#1C6F3D"><path d="M10 7H6a3 3 0 00-3 3v4h5v-4H5.5A1.5 1.5 0 017 8.5h3zm11 0h-4a3 3 0 00-3 3v4h5v-4h-2.5A1.5 1.5 0 0118 8.5h3z"/></svg>
+      <p style="margin-top:20px">{{ t.closing }}</p><small>{{ t.tagline }}</small></div>
     </div>
   </div>
 </section>
-
-<section class="section heritage" aria-labelledby="hh">
-  <div class="wrap">
-    <div>
-      <h2 id="hh">{{ t.heritage_title }}</h2>
-      <div class="prose">{% for p in t.heritage_p %}<p>{{ p }}</p>{% endfor %}</div>
-    </div>
-    <figure><img src="{{ img }}img/printing-2.webp" alt="" loading="lazy"><div class="since"><small>{{ t.stat_1_l }}</small><b>1975</b></div></figure>
-  </div>
-</section>
-
-<section class="section" aria-label="{{ t.vmv_title }}">
-  <div class="wrap vmv">
-    <article><h3>{{ t.vision_t }}</h3><p>{{ t.vision }}</p></article>
-    <article><h3>{{ t.mission_t }}</h3><p>{{ t.mission }}</p></article>
-    <article><h3>{{ t.values_t }}</h3><dl>{% for v in t.value_items %}<div><dt>{{ v[0] }}</dt><dd>{{ v[1] }}</dd></div>{% endfor %}</dl></article>
-  </div>
-</section>
-
-<section class="section capabilities" aria-labelledby="ch">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="ch">{{ t.cap_title }}</h2><p>{{ t.cap_p }}</p></div>
-    <ul class="cap-list">{% for c in t.cap_list %}<li>{{ c }}</li>{% endfor %}</ul>
-  </div>
-</section>
-
-<section class="section white" id="quality" aria-labelledby="qh">
-  <div class="wrap split">
-    <figure><img src="{{ img }}img/quality.webp" alt="" loading="lazy"></figure>
-    <div>
-      <h2 id="qh">{{ t.quality_title }}</h2>
-      <p class="head">{{ t.quality_head }}</p>
-      <div class="prose">{% for p in t.quality_p %}<p>{{ p }}</p>{% endfor %}</div>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="rh">
-  <div class="wrap split rev">
-    <figure><img src="{{ img }}img/resources.webp" alt="" loading="lazy"></figure>
-    <div>
-      <h2 id="rh">{{ t.res_title }}</h2>
-      <p class="head">{{ t.res_head }}</p>
-      <div class="prose">{% for p in t.res_p %}<p>{{ p }}</p>{% endfor %}</div>
-    </div>
-  </div>
-</section>
-
-<section class="section industries white" aria-labelledby="ih">
-  <div class="wrap">
-    <figure><img src="{{ img }}img/industries.webp" alt="" loading="lazy"></figure>
-    <div>
-      <h2 id="ih">{{ t.ind_title }}</h2>
-      <p>{{ t.ind_p }}</p>
-      <ul class="tags">{% for i in t.industries %}<li>{{ i }}</li>{% endfor %}</ul>
-    </div>
-  </div>
-</section>
-
-<section class="section advantages" aria-labelledby="ah">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="ah">{{ t.adv_title }}</h2></div>
-    <ul class="adv-grid">{% for a in t.advantages %}<li><h3>{{ a[0] }}</h3><p>{{ a[1] }}</p></li>{% endfor %}</ul>
-  </div>
-</section>
-{% include "closing.html" %}
 {% endblock %}

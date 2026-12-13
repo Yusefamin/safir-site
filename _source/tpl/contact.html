@@ -1,67 +1,69 @@
 {% extends "base.html" %}
 {% block main %}
-<section class="page-head">
-  <img class="mark" src="{{ img }}emblem-white.webp" alt="">
-  <div class="wrap">
-    <div>
-      <p class="crumbs"><a href="{{ link('index') }}">{{ t.nav_home }}</a> / {{ t.cta_quote }}</p>
-      <h1>{{ t.contact_title }}</h1>
-      <p>{{ t.contact_lead }}</p>
-    </div>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap contact">
-    <div class="info">
-      <a class="info-card wa" href="#" data-wa target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span><small>{{ t.phone_t }}</small><b>{{ t.phone_ph }}</b></span></a>
-      <a class="info-card" href="#" data-mail><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span><small>{{ t.email_t }}</small><b>{{ t.email_ph }}</b></span></a>
-      <div class="info-card"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>{{ t.addr_t }}</small><b>{{ t.addr }}</b></span></div>
-      <p class="info-meta">{{ t.postal }}<br>{{ t.cr }}<br>{{ t.area }}</p>
-      <div class="map">{{ t.map_ph }}</div>
+<section style="padding:80px 0 140px">
+  <div class="wrap ct">
+    <div class="ct-side">
+      <p class="crumbs h-in"><a href="{{ link('index') }}">{{ t.nav_home }}</a> <span style="margin:0 8px">/</span> <b>{{ t.cta_quote }}</b></p>
+      <h1 class="h-in d1">{{ t.ct_h1 }}<br><span class="lt">{{ t.ct_h2 }}</span></h1>
+      <p class="lead h-in d2">{{ t.contact_lead }}</p>
+      <div class="ccards">
+        <a class="cc wa" href="#" data-wa target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></svg></span><span><small>{{ t.phone_t }}</small><b>{{ t.phone_ph }}</b></span></a>
+        <a class="cc" href="#" data-mail><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6" stroke-linecap="round"/></svg></span><span><small>{{ t.email_t }}</small><b>{{ t.email_ph }}</b></span></a>
+        <div class="cc"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>{{ t.addr_t }}</small><b>{{ t.addr }}</b></span></div>
+      </div>
+      <p class="cmeta">{{ t.postal }}<br>{{ t.cr }} · {{ t.area }}</p>
     </div>
 
-    <form class="form-card form" novalidate data-form>
-      <ol class="progress" aria-hidden="true">{% for n in t.step_names %}<li{% if loop.first %} class="lit"{% endif %}>{{ loop.index }}. {{ n }}</li>{% endfor %}</ol>
-
+    <form class="fcard form" novalidate data-form>
+      <img class="fl floatS hide-m" src="{{ a }}emblem.webp" alt="">
+      <ol class="prog" aria-hidden="true">{% for n in t.step_names %}<li{% if loop.first %} class="lit"{% endif %}>{{ loop.index }} · {{ n }}</li>{% endfor %}</ol>
       <fieldset class="fs on" data-step="1">
         <legend>{{ t.step_names[0] }}</legend>
-        <div class="row2">
-          <div class="field"><label for="f1">{{ t.f_company }}</label><input id="f1" name="company" autocomplete="organization"></div>
-          <div class="field"><label for="f2">{{ t.f_name }}</label><input id="f2" name="name" autocomplete="name"></div>
-          <div class="field"><label for="f3">{{ t.f_phone }}</label><input id="f3" name="phone" type="tel" dir="ltr" placeholder="+966 5X XXX XXXX" autocomplete="tel"></div>
-          <div class="field"><label for="f4">{{ t.f_email }}</label><input id="f4" name="email" type="email" dir="ltr" autocomplete="email"></div>
-          <div class="field"><label for="f5">{{ t.f_sector }}</label><select id="f5" name="sector">{% for i in t.industries %}<option>{{ i }}</option>{% endfor %}<option>{{ t.f_other }}</option></select></div>
-          <div class="field"><label for="f6">{{ t.f_city }}</label><input id="f6" name="city" placeholder="{{ t.f_city_ph }}"></div>
+        <div class="grid2">
+          <div class="fld"><label for="f1">{{ t.f_company }}</label><input id="f1" name="company" autocomplete="organization"></div>
+          <div class="fld"><label for="f2">{{ t.f_name }}</label><input id="f2" name="name" autocomplete="name"></div>
+          <div class="fld"><label for="f3">{{ t.f_phone }}</label><input id="f3" name="phone" type="tel" dir="ltr" placeholder="+966 5X XXX XXXX" autocomplete="tel"></div>
+          <div class="fld"><label for="f4">{{ t.f_email }}</label><input id="f4" name="email" type="email" dir="ltr" autocomplete="email"></div>
+          <div class="fld"><label for="f5">{{ t.f_sector }}</label><select id="f5" name="sector">{% for i in t.industries %}<option>{{ i }}</option>{% endfor %}<option>{{ t.f_other }}</option></select></div>
+          <div class="fld"><label for="f6">{{ t.f_city }}</label><input id="f6" name="city" placeholder="{{ t.f_city_ph }}"></div>
         </div>
       </fieldset>
-
       <fieldset class="fs" data-step="2">
         <legend>{{ t.f_need }}</legend>
-        <p style="color:var(--ink-2);margin-top:-8px">{{ t.f_need_hint }}</p>
-        <div class="checks">{% for s in t.solutions %}<label class="check"><input type="checkbox" name="need" value="{{ s.title }}"> {{ s.title }}</label>{% endfor %}</div>
+        <p style="margin:-12px 0 18px;color:var(--ink2)">{{ t.f_need_hint }}</p>
+        <div class="grid2" style="gap:12px">{% for s in t.solutions %}<label class="chk"><input type="checkbox" name="need" value="{{ s.title }}"> {{ s.title }}</label>{% endfor %}</div>
       </fieldset>
-
       <fieldset class="fs" data-step="3">
         <legend>{{ t.step_names[2] }}</legend>
-        <div class="row2">
-          <div class="field"><label for="f7">{{ t.f_qty }}</label><input id="f7" name="qty" placeholder="{{ t.f_qty_ph }}"></div>
-          <div class="field"><label for="f8">{{ t.f_when }}</label><select id="f8" name="when">{% for o in t.f_when_opts %}<option>{{ o }}</option>{% endfor %}</select></div>
+        <div class="grid2">
+          <div class="fld"><label for="f7">{{ t.f_qty }}</label><input id="f7" name="qty" placeholder="{{ t.f_qty_ph }}"></div>
+          <div class="fld"><label for="f8">{{ t.f_when }}</label><select id="f8" name="when">{% for o in t.f_when_opts %}<option>{{ o }}</option>{% endfor %}</select></div>
         </div>
-        <div class="field"><label for="f9">{{ t.f_notes }}</label><textarea id="f9" name="notes" placeholder="{{ t.f_notes_ph }}"></textarea></div>
+        <div class="fld" style="margin-top:18px"><label for="f9">{{ t.f_notes }}</label><textarea id="f9" name="notes" placeholder="{{ t.f_notes_ph }}"></textarea></div>
       </fieldset>
-
-      <div class="form-nav">
-        <button class="btn btn-quiet" type="button" data-back hidden>{{ t.f_back }}</button>
-        <button class="btn btn-primary" type="button" data-next data-next-label="{{ t.f_next }}" data-send-label="{{ t.f_send }}">{{ t.f_next }}</button>
+      <div class="fnav">
+        <button class="btn btn-o" type="button" data-back hidden>{{ t.f_back }}</button>
+        <button class="btn btn-g" type="button" data-next data-next-label="{{ t.f_next }}" data-send-label="{{ t.f_send }}">{{ t.f_next }}</button>
       </div>
-
       <div class="done" role="status">
-        <img src="{{ img }}emblem.webp" alt="">
+        <div class="planebox" aria-hidden="true">
+          <svg viewBox="0 0 260 160" width="260" height="160" style="position:absolute;inset:0"><path d="M240 140 C 180 120, 160 40, 60 60" fill="none" stroke="#1C6F3D" stroke-width="2" stroke-dasharray="6 8"/></svg>
+          <svg class="pl2" viewBox="0 0 24 24" width="64" height="64" fill="#103D29"><path d="M22 2L2 10.5l7 2.5 2.5 7L22 2zM9 13l9-8-6.5 10z"/></svg>
+        </div>
         <h2>{{ t.done_t }}</h2>
         <p>{{ t.done_p }}</p>
-        <div class="ctas"><button class="btn btn-primary" type="button" data-resend>{{ t.done_again }}</button><button class="btn btn-quiet" type="button" data-reset>{{ t.done_new }}</button></div>
+        <div class="ctas"><button class="btn btn-g" type="button" data-resend>{{ t.done_again }}</button><button class="btn btn-o" type="button" data-reset>{{ t.done_new }}</button></div>
       </div>
     </form>
+  </div>
+</section>
+<section style="padding:0 0 120px">
+  <div class="wrap">
+    <div class="mapbox" aria-label="{{ t.addr }}">
+      <svg aria-hidden="true" viewBox="0 0 1280 380" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#CFE3D6" stroke-width="2" fill="none"><path d="M0 80 H1280M0 200 H1280M0 310 H1280M200 0 V380M520 0 V380M860 0 V380M1120 0 V380"/></g><path d="M0 260 C 300 180, 500 320, 800 200 S 1150 120, 1280 160" stroke="#fff" stroke-width="14" fill="none"/><rect x="560" y="110" width="160" height="90" rx="10" fill="#8A8C8E"/></svg>
+      <div class="pin"><span>{{ t.site_name }}</span><i style="width:2px;height:24px;background:var(--deep)"></i><i style="width:16px;height:16px;border-radius:50%;background:var(--green);border:3px solid var(--deep)"></i></div>
+      <div class="ph">{{ t.map_ph }}</div>
+    </div>
   </div>
 </section>
 {% endblock %}
